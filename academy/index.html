@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WinOps Academy – Free Windows Server, PowerShell, DevOps & SRE practice questions</title>
+<meta name="description" content="Free study app for Windows Server, Active Directory, PowerShell automation, DevOps, Azure/AWS and SRE: 800+ practice questions, timed mock exams, interview prep and deep-dive lessons. Founded by Gopinath Karthikeyan.">
+<meta name="author" content="Gopinath Karthikeyan">
+<link rel="canonical" href="https://winopsacademy.com/academy/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WinOps Academy – Free Windows & DevOps practice questions">
+<meta property="og:description" content="800+ practice questions, mock exams and interview prep for Windows Server, PowerShell, DevOps, Cloud and SRE.">
+<meta property="og:url" content="https://winopsacademy.com/academy/">
+<meta property="og:image" content="https://winopsacademy.com/assets/og-image.png">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"WinOps Academy","url":"https://winopsacademy.com/academy/","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Gopinath Karthikeyan","url":"https://gopinathkarthikeyan-i.github.io/","jobTitle":"Founder, WinOps Academy"},"publisher":{"@type":"Organization","name":"WinOps Academy","url":"https://winopsacademy.com/","founder":{"@type":"Person","name":"Gopinath Karthikeyan"}}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout idea: sticky tab bar, one narrow working column, dense rows; console-like mono for commands. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#15202b; --muted:#5a6775; --line:#d8dee6;
+  --accent:#1d4f8c; --accent-soft:#e6eef8; --gold:#C9962B; --navy:#0B1A2E; --good:#17794a; --bad:#bf3a2b; --warn:#a86a12;
+  --code-bg:#eef1f5;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1A2E; --surface:#11243d; --ink:#e5ebf1; --muted:#93a1b0; --line:#2a3644;
+    --accent:#E8B64C; --accent-soft:#2a2614; --gold:#E8B64C; --navy:#0B1A2E; --good:#4dc48b; --bad:#f2776c; --warn:#e2b257;
+    --code-bg:#0b1016; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1A2E; --surface:#11243d; --ink:#e5ebf1; --muted:#93a1b0; --line:#2a3644;
+  --accent:#E8B64C; --accent-soft:#2a2614; --gold:#E8B64C; --navy:#0B1A2E; --good:#4dc48b; --bad:#f2776c; --warn:#e2b257;
+  --code-bg:#0b1016; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 16px 0;max-width:820px;margin:0 auto}
+.brand b{font-weight:600;letter-spacing:.01em}
+.brand span{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:4px;overflow-x:auto;padding:8px 12px 0;max-width:820px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;padding:8px 12px;color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;border-bottom:3px solid transparent}
+nav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+main{max-width:820px;margin:0 auto;padding:16px 16px 64px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:20px;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:16px;margin:0;font-weight:600}
+h3{font-size:15px;margin:6px 0 0;font-weight:600;color:var(--accent)}
+p{margin:0}
+.muted{color:var(--muted);font-size:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+select,button{font:inherit}
+select{flex:1 1 140px;min-width:0;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+button{cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:9px 14px;font-weight:500}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] button.primary{color:#08121d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) button.primary{color:#08121d}}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.spread{justify-content:space-between}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.l1{color:var(--good);border-color:var(--good)}
+.pill.l2{color:var(--warn);border-color:var(--warn)}
+.pill.l3{color:var(--bad);border-color:var(--bad)}
+.pill.cert{color:var(--accent);border-color:var(--accent)}
+.q{font-size:17px;font-weight:500}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;font-weight:400;overflow-wrap:anywhere}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.ok{border-color:var(--good);box-shadow:inset 4px 0 0 var(--good)}
+.opt.no{border-color:var(--bad);box-shadow:inset 4px 0 0 var(--bad)}
+.explain{border-left:3px solid var(--accent);padding:4px 0 4px 12px;font-size:15px}
+.verdict.ok{color:var(--good);font-weight:600}
+.verdict.no{color:var(--bad);font-weight:600}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px;text-align:left;font-weight:400;width:100%}
+.item .t{font-weight:500}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.bar i.good{background:var(--good)} .bar i.bad{background:var(--bad)} .bar i.warn{background:var(--warn)}
+pre{margin:0;background:var(--code-bg);border:1px solid var(--line);border-radius:6px;padding:10px;overflow-x:auto;font-family:var(--mono);font-size:13px}
+.lesson ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.lesson{max-width:65ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.tile b{display:block;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.tile span{color:var(--muted);font-size:13px}
+.timer{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.timer.low{color:var(--bad)}
+.grid{display:flex;flex-wrap:wrap;gap:6px}
+.grid button{width:40px;padding:6px 0;font-size:13px;font-variant-numeric:tabular-nums}
+.grid button.done{background:var(--accent-soft);border-color:var(--accent)}
+.grid button.cur{outline:2px solid var(--accent)}
+.flash{min-height:200px;justify-content:center}
+.answer{white-space:pre-wrap}
+.plain{background:var(--accent-soft);border-radius:8px;padding:10px 12px;font-size:15px}
+.dg{border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.dgt{font-weight:600;font-size:14px}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.fs{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);position:relative;margin-bottom:14px;font-size:14px}
+.fs:last-child{margin-bottom:0}
+.fs:not(:last-child)::after{content:"";position:absolute;left:21px;bottom:-15px;height:14px;border-left:2px solid var(--muted)}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--surface);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.fail{display:block;font-size:13px;color:var(--bad)}
+.fs.cur,.tn.cur{border-color:var(--accent);background:var(--accent-soft)}
+.dim{opacity:.3}
+.tree{display:flex;flex-direction:column;gap:6px}
+.tn{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:6px 10px;background:var(--surface);font-size:14px}
+.elbow{color:var(--muted);margin-right:6px}
+.seq{display:flex;flex-direction:column}
+.sr{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border-radius:6px}
+.sh{margin-bottom:4px}
+.sh span{text-align:center;font-weight:600;font-size:12px;padding:4px 2px;margin:0 3px;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow-wrap:anywhere}
+.ln{grid-row:1;justify-self:center;width:0;border-left:2px dashed var(--line)}
+.ar{grid-row:1;z-index:1;align-self:center;margin:6px calc(100% / (var(--s) * 2)) 10px;padding:0 10px 3px;text-align:center;font-size:12px;border-bottom:2px solid var(--accent);position:relative;overflow-wrap:anywhere}
+.ar span,.note span{background:var(--bg);padding:0 2px}
+.ar::after{content:"";position:absolute;bottom:-6px;border:5px solid transparent}
+.ar.right::after{right:-2px;border-left:8px solid var(--accent);border-right:0}
+.ar.left::after{left:-2px;border-right:8px solid var(--accent);border-left:0}
+.note{grid-row:1;z-index:1;align-self:center;justify-self:center;margin:6px 2px;padding:3px 5px;font-size:12px;text-align:center;border:1px solid var(--accent);border-radius:6px;background:var(--bg);overflow-wrap:anywhere}
+.note span{padding:0}
+.sr.cur{background:var(--accent-soft)}
+.sr.cur .ar span,.sr.cur .note,.sr.cur .note span{background:var(--accent-soft);font-weight:600}
+.cap{display:flex;flex-direction:column;gap:2px;font-size:14px;min-height:3.2em}
+.reflist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.reflist a{color:var(--accent);overflow-wrap:anywhere}
+header{background:var(--navy);border-bottom:0;color:#F2F5F9}
+.brand{align-items:center;padding:10px 16px 2px}
+.brand a.home{display:flex;align-items:center;gap:10px;color:#F2F5F9;text-decoration:none}
+.logo{width:34px;height:34px;border-radius:9px;background:#E8B64C;color:#0B1A2E;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;flex:none}
+.brand b{font-size:17px;display:block;line-height:1.15;color:#F2F5F9}
+.brand small{display:block;color:#E8B64C;font-size:12px;font-weight:500}
+.brand > #count{color:#9fb3c8}
+.brand .logo{color:#0B1A2E;font-size:18px}
+nav a{color:#b9c6d4}
+nav a.on{color:#E8B64C;border-bottom-color:#E8B64C}
+button.primary{background:var(--gold);border-color:var(--gold);color:#0B1A2E}
+@media (max-width:560px){
+  .brand > #count{display:none}
+  nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:4px 6px 0}
+  nav a{text-align:center;padding:8px 2px;font-size:13.5px}
+}
+footer.site{max-width:820px;margin:0 auto;padding:22px 16px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:10px}
+footer.site .row a{color:var(--accent);text-decoration:none;font-weight:500}
+footer.site .fine{font-size:12.5px}
+.ad{border:1px dashed var(--line);border-radius:8px;padding:8px;text-align:center;color:var(--muted);font-size:12px;min-height:90px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.ad .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.cta{background:var(--accent-soft);border-radius:8px;padding:12px 14px;font-size:14px}
+.cta a{color:var(--accent);font-weight:600}
+</style>
+<script>
+var BANK={topics:{},q:[],iv:[],lessons:[],sum:{},refs:{},dg:{},dgl:[],
+  hid:function(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36)},
+  add:function(text){var B=this;text.replace(/\\([`$])/g,'$1').split('\n').forEach(function(l){
+    l=l.trim();if(!l)return;var p=l.split(' :: ');
+    if(p[0]==='T')B.topics[p[1]]={id:p[1],track:p[2],name:p[3],cert:p[4]||''};
+    else if(p[0]==='Q')B.q.push({id:B.hid(p[1]+p[3]),t:p[1],lv:+p[2],q:p[3],a:p[4],w:[p[5],p[6],p[7]],x:p[8]||''});
+    else if(p[0]==='I')B.iv.push({id:B.hid(p[1]+p[3]),t:p[1],lv:+p[2],q:p[3],a:p[4]});
+    else if(p[0]==='L')B.lessons.push({t:p[1],title:p[2],body:p[3]});
+    else if(p[0]==='S')B.sum[p[1]+'|'+p[2]]=p[3];
+    else if(p[0]==='R')B.refs[p[1]+'|'+p[2]]=p[3].split(' ;; ').map(function(x){var f=x.split(' | ');return {label:f[0],url:f[1]}});
+    else if(p[0]==='D'){var items=p[5].split(' ;; ').map(function(x){return x.split(' | ')});var d={n:B.dgl.length,kind:p[3],title:p[4],actors:[],steps:[]};
+      if(d.kind==='seq')d.actors=items.shift();
+      d.steps=items.map(function(f){if(d.kind==='seq'){var ab=f[0].split('>');return {a:+ab[0],b:+ab[1],label:f[1],detail:f[2]||''}}
+        if(d.kind==='tree')return {depth:+f[0],label:f[1],detail:f[2]||''};
+        return {label:f[0],detail:f[1]||'',fail:f[2]||''}});
+      B.dgl.push(d);var k=p[1]+'|'+p[2];(B.dg[k]=B.dg[k]||[]).push(d)}
+  })}};
+</script>
+<script src="data/windows.js"></script>
+<script src="data/automation.js"></script>
+<script src="data/devops.js"></script>
+<script src="data/cloud.js"></script>
+<script src="data/windows2.js"></script>
+<script src="data/automation2.js"></script>
+<script src="data/realworld.js"></script>
+<script src="data/deep-windows.js"></script>
+<script src="data/deep-windows-visuals.js"></script>
+<script src="data/deep-netsec.js"></script>
+<script src="data/deep-roles.js"></script>
+<script src="data/sre.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><a class="home" href="/" aria-label="WinOps Academy home"><span class="logo">W</span><span><b>WinOps Academy</b><small>Free Windows &amp; DevOps prep</small></span></a><span id="count"></span></div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+<footer class="site">
+  <div class="row"><a href="https://www.youtube.com/@GopinathKarthikeyanSRE" rel="noopener">YouTube</a><a href="https://www.instagram.com/karthikeyangopinath" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/gopinath-karthikeyan-sre" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/GopinathKarthikeyann" rel="noopener">Facebook</a><a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog</a></div>
+  <div class="row"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/disclaimer.html">Disclaimer</a><a href="/contact.html">Contact</a></div>
+  <p class="fine">WinOps Academy is a free learning project founded by <a href="https://gopinathkarthikeyan-i.github.io/">Gopinath Karthikeyan</a>, Windows SRE. Not affiliated with or endorsed by Microsoft, Amazon Web Services or any certification body. Questions are original practice items, not real exam questions. Your progress is saved only in this browser.</p>
+</footer>
+<script>
+(function(){
+var TRACKS={windows:'Windows',auto:'Automation',rw:'Real-world automation',devops:'DevOps',cloud:'Cloud (Azure + AWS)',sre:'SRE'};
+var LV={1:'Beginner',2:'Intermediate',3:'Advanced'};
+var VIEWS=[['learn','Learn'],['practice','Practice'],['exam','Mock exam'],['interview','Interview'],['cards','Flashcards'],['progress','Progress']];
+var KEY='ops-academy-v1';
+/* Ads: OFF until the owner enables them. Set enabled:true and fill client/slot ids (Google AdSense) to switch on. */
+var ADS={enabled:false,client:'',slot:'',preview:/[?&]adpreview=1/.test(location.search)};
+function ad(place){if(!(ADS.enabled&&ADS.client)&&!ADS.preview)return '';
+  if(!ADS.enabled||!ADS.client)return '<div class="ad"><span class="lbl">Advertisement</span><span>Ad slot preview: '+place+'</span></div>';
+  setTimeout(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}},0);
+  return '<div class="ad"><span class="lbl">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="'+ADS.client+'" data-ad-slot="'+ADS.slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins></div>'}
+var answered=0;
+if(ADS.enabled&&ADS.client){var sc=document.createElement('script');sc.async=true;sc.crossOrigin='anonymous';sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADS.client;document.head.appendChild(sc)}
+var S={st:{},bm:{},iv:{},exams:[]};
+try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);for(var k in S)if(o[k])S[k]=o[k];}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var F={track:'all',topic:'all',lv:0,mode:'all'};
+var DG={};
+var view='learn', openTopic=null, P=null, E=null, C=null, IVopen={}, confirmReset=false;
+var main=document.getElementById('main');
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function topicList(track){return Object.keys(BANK.topics).map(function(k){return BANK.topics[k]}).filter(function(t){return track==='all'||t.track===track})}
+function certs(){var c={};topicList('all').forEach(function(t){if(t.cert)c[t.cert]=1});return Object.keys(c).sort()}
+function match(x){var t=BANK.topics[x.t];if(!t)return false;
+  if(F.track!=='all'&&t.track!==F.track)return false;
+  if(F.topic!=='all'&&x.t!==F.topic)return false;
+  if(F.lv&&x.lv!==F.lv)return false;return true}
+function modeOk(q){var s=S.st[q.id];
+  if(F.mode==='new')return !s; if(F.mode==='wrong')return s&&!s.l; if(F.mode==='bm')return !!S.bm[q.id]; return true}
+function sel(id,opts,val){return '<select id="'+id+'" data-f="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(o[0])===String(val)?' selected':'')+'>'+esc(o[1])+'</option>'}).join('')+'</select>'}
+function filterBar(withMode){
+  var h='<div class="filters">';
+  h+=sel('f-track',[['all','All tracks']].concat(Object.keys(TRACKS).map(function(k){return [k,TRACKS[k]]})),F.track);
+  h+=sel('f-topic',[['all','All topics']].concat(topicList(F.track).map(function(t){return [t.id,t.name]})),F.topic);
+  h+=sel('f-lv',[[0,'All levels'],[1,'Beginner'],[2,'Intermediate'],[3,'Advanced']],F.lv);
+  if(withMode)h+=sel('f-mode',[['all','All questions'],['new','Not yet answered'],['wrong','Answered wrong'],['bm','Bookmarked']],F.mode);
+  return h+'</div>'}
+function tags(x){var t=BANK.topics[x.t];return '<div class="row"><span class="pill">'+esc(t.name)+'</span><span class="pill l'+x.lv+'">'+LV[x.lv]+'</span>'+(t.cert?'<span class="pill cert">'+esc(t.cert)+'</span>':'')+'</div>'}
+function record(q,ok){var s=S.st[q.id]||{s:0,c:0,l:0};s.s++;if(ok)s.c++;s.l=ok?1:0;S.st[q.id]=s;save()}
+function withOpts(q){return {q:q,opts:shuffle([q.a].concat(q.w))}}
+
+/* ---------- Learn ---------- */
+function body(b){var out='',ul=[],code=[];
+  function flush(){if(ul.length){out+='<ul>'+ul.join('')+'</ul>';ul=[]}if(code.length){out+='<pre>'+esc(code.join('\n'))+'</pre>';code=[]}}
+  b.split(' ;; ').forEach(function(p){
+    if(p.indexOf('$ ')===0){if(ul.length)flush();code.push(p.slice(2))}
+    else if(p.indexOf('- ')===0){if(code.length)flush();ul.push('<li>'+esc(p.slice(2))+'</li>')}
+    else if(p.indexOf('# ')===0){flush();out+='<h3>'+esc(p.slice(2))+'</h3>'}
+    else{flush();out+='<p>'+esc(p)+'</p>'}});
+  flush();return out}
+function refs(list){if(!list)return '';var li=list.filter(function(r){return r.url&&(r.url.indexOf('https://learn.microsoft.com/')===0||r.url.indexOf('https://sre.google/')===0)}).map(function(r){return '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>'}).join('');
+  return li?'<h3>Microsoft references</h3><ul class="reflist">'+li+'</ul>':''}
+function diagram(d){var cur=DG[d.n],all=(cur===undefined),n=d.steps.length;
+  function cls(i){return all?'':i<cur?' done':i===cur?' cur':' dim'}
+  var h='<div class="dg"><div class="dgt">'+esc(d.title)+'</div>';
+  if(d.kind==='flow'){h+='<ol class="flow">';d.steps.forEach(function(s,i){h+='<li class="fs'+cls(i)+'"><span class="num">'+(i+1)+'</span><div><b>'+esc(s.label)+'</b>'+(s.fail?'<span class="fail">'+esc(s.fail)+'</span>':'')+'</div></li>'});h+='</ol>'}
+  else if(d.kind==='tree'){h+='<div class="tree">';d.steps.forEach(function(s,i){h+='<div class="tn'+cls(i)+'" style="margin-left:'+(s.depth*16)+'px">'+(s.depth?'<span class="elbow">&#8627;</span>':'')+'<b>'+esc(s.label)+'</b></div>'});h+='</div>'}
+  else{var na=d.actors.length;h+='<div class="seq" style="--n:'+na+'"><div class="sr sh">'+d.actors.map(function(a){return '<span>'+esc(a)+'</span>'}).join('')+'</div>';
+    d.steps.forEach(function(s,i){var lanes='';for(var k=1;k<=na;k++)lanes+='<i class="ln" style="grid-column:'+k+'"></i>';
+      var lo=Math.min(s.a,s.b),hi=Math.max(s.a,s.b),lab='<span>'+(i+1)+'. '+esc(s.label)+'</span>';
+      h+='<div class="sr'+cls(i)+'">'+lanes+(lo===hi?'<div class="note" style="grid-column:'+lo+'">'+lab+'</div>':'<div class="ar '+(s.b>s.a?'right':'left')+'" style="grid-column:'+lo+'/'+(hi+1)+';--s:'+(hi-lo+1)+'">'+lab+'</div>')+'</div>'});
+    h+='</div>'}
+  h+='<div class="cap">'+(all?'<span class="muted">Tap Step through to follow it one step at a time.</span>':'<b>Step '+(cur+1)+' of '+n+': '+esc(d.steps[cur].label)+'</b><span>'+esc(d.steps[cur].detail)+'</span>')+'</div>';
+  h+='<div class="row">'+(all?'':'<button data-act="dg" data-n="'+d.n+'" data-d="-1"'+(cur>0?'':' disabled')+'>Back</button>')+'<button class="primary" data-act="dg" data-n="'+d.n+'" data-d="1">'+(all?'Step through':cur===n-1?'Finish':'Next')+'</button>'+(all?'':'<button data-act="dg" data-n="'+d.n+'" data-d="0">Show all</button>')+'</div>';
+  return h+'</div>'}
+function vLearn(){
+  if(openTopic&&BANK.topics[openTopic]){var t=BANK.topics[openTopic];
+    var ls=BANK.lessons.filter(function(l){return l.t===t.id});
+    var nq=BANK.q.filter(function(q){return q.t===t.id}).length, ni=BANK.iv.filter(function(q){return q.t===t.id}).length;
+    var h='<div class="row"><button data-act="back">Back to topics</button></div><h1>'+esc(t.name)+'</h1>';
+    h+='<div class="row"><span class="pill">'+esc(TRACKS[t.track])+'</span>'+(t.cert?'<span class="pill cert">'+esc(t.cert)+'</span>':'')+'</div>';
+    ls.forEach(function(l){var k=l.t+'|'+l.title;
+      h+='<div class="card lesson"><h2>'+esc(l.title)+'</h2>'+(BANK.sum[k]?'<p class="plain"><b>In simple words.</b> '+esc(BANK.sum[k])+'</p>':'')
+        +(BANK.dg[k]||[]).map(diagram).join('')+body(l.body)+refs(BANK.refs[k])+'</div>'});
+    h+=ad('end of lesson')+'<p class="cta">Like short video tips? <a href="https://www.youtube.com/@GopinathKarthikeyanSRE" rel="noopener">WinOps Academy on YouTube</a> · <a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog with full scripts</a></p>';
+    h+='<div class="row"><button class="primary" data-act="go-practice" data-t="'+t.id+'">Practice '+nq+' questions</button><button data-act="go-interview" data-t="'+t.id+'">'+ni+' interview questions</button></div>';
+    return h}
+  var h='<h1>Concepts by track</h1><p class="muted">Read the lesson, then practice the topic. Start at the top of a track and work down.</p>';
+  h+='<div class="filters">'+sel('f-track',[['all','All tracks']].concat(Object.keys(TRACKS).map(function(k){return [k,TRACKS[k]]})),F.track)+'</div>';
+  Object.keys(TRACKS).forEach(function(tr){if(F.track!=='all'&&F.track!==tr)return;
+    h+='<h2>'+TRACKS[tr]+'</h2><div class="list">';
+    topicList(tr).forEach(function(t){var qs=BANK.q.filter(function(q){return q.t===t.id});
+      var done=qs.filter(function(q){return S.st[q.id]&&S.st[q.id].l}).length;var pct=qs.length?Math.round(done/qs.length*100):0;
+      h+='<button class="item" data-act="open" data-t="'+t.id+'"><div class="row spread"><span class="t">'+esc(t.name)+'</span>'+'<span class="row">'+(BANK.lessons.filter(function(l){return l.t===t.id}).length>1?'<span class="pill l2">Deep dive</span>':'')+(t.cert?'<span class="pill cert">'+esc(t.cert)+'</span>':'')+'</span></div><div class="bar"><i class="good" style="width:'+pct+'%"></i></div><span class="muted">'+done+' of '+qs.length+' questions correct</span></button>'});
+    h+='</div>'});
+  return h}
+
+/* ---------- Practice ---------- */
+function startPractice(){P={list:shuffle(BANK.q.filter(function(q){return match(q)&&modeOk(q)})).map(withOpts),i:0,pick:null,ok:0,n:0}}
+function vPractice(){if(!P)startPractice();
+  var h='<h1>Practice</h1>'+filterBar(true);
+  if(!P.list.length)return h+'<div class="card"><p>No questions match these filters. Widen the track, topic, level or question set.</p></div>';
+  if(P.i>=P.list.length)return h+'<div class="card"><h2>Set finished</h2><p>'+P.ok+' of '+P.n+' correct.</p><div class="row"><button class="primary" data-act="p-restart">Start again</button></div></div>';
+  var it=P.list[P.i],q=it.q;
+  h+='<div class="card"><div class="row spread"><span class="muted">Question '+(P.i+1)+' of '+P.list.length+'</span><button data-act="bm" data-id="'+q.id+'">'+(S.bm[q.id]?'Remove bookmark':'Bookmark')+'</button></div>'+tags(q)+'<p class="q">'+esc(q.q)+'</p><div class="opts">';
+  it.opts.forEach(function(o,i){var c='opt';if(P.pick!==null){if(o===q.a)c+=' ok';else if(i===P.pick)c+=' no'}
+    h+='<button class="'+c+'" data-act="p-pick" data-i="'+i+'"'+(P.pick!==null?' disabled':'')+'>'+esc(o)+'</button>'});
+  h+='</div>';
+  if(P.pick!==null){var ok=it.opts[P.pick]===q.a;
+    h+='<p class="verdict '+(ok?'ok':'no')+'">'+(ok?'Correct':'Incorrect')+'</p><p class="explain">'+esc(q.x)+'</p><div class="row"><button class="primary" data-act="p-next">Next question</button></div>'+((P.n>0&&P.n%8===0)?ad('after every 8 practice answers'):'')}
+  return h+'</div>'}
+
+/* ---------- Exam ---------- */
+var EX={scope:'all',n:20};
+function examPool(){var s=EX.scope;return BANK.q.filter(function(q){var t=BANK.topics[q.t];
+  if(s==='all')return true; if(s.indexOf('t:')===0)return t.track===s.slice(2); return t.cert===s.slice(2)})}
+function fmt(sec){var m=Math.floor(sec/60),s=sec%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+var tick=null;
+function stopTick(){if(tick){clearInterval(tick);tick=null}}
+function finishExam(){stopTick();E.done=true;var ok=0,by={};
+  E.list.forEach(function(it,i){var right=E.ans[i]!==undefined&&it.opts[E.ans[i]]===it.q.a;if(right)ok++;
+    var b=by[it.q.t]||(by[it.q.t]={ok:0,n:0});b.n++;if(right)b.ok++;
+    if(E.ans[i]!==undefined)record(it.q,right)});
+  E.ok=ok;E.by=by;S.exams.unshift({d:new Date().toISOString().slice(0,10),scope:E.label,ok:ok,n:E.list.length});S.exams=S.exams.slice(0,30);save()}
+function vExam(){
+  if(!E){var opts=[['all','All tracks']].concat(Object.keys(TRACKS).map(function(k){return ['t:'+k,'Track: '+TRACKS[k]]})).concat(certs().map(function(c){return ['c:'+c,'Aligned to '+c]}));
+    var pool=examPool().length;
+    return '<h1>Mock exam</h1><p class="muted">Timed at one minute per question. Answers and explanations appear after you submit. Certification sets follow the exam topics; they are practice questions, not real exam items.</p><div class="card"><div class="filters">'+sel('x-scope',opts,EX.scope)+sel('x-n',[[10,'10 questions'],[20,'20 questions'],[40,'40 questions'],[60,'60 questions']],EX.n)+'</div><p class="muted">'+pool+' questions available in this scope.</p><div class="row"><button class="primary" data-act="x-start"'+(pool?'':' disabled')+'>Start exam</button></div></div>'}
+  if(E.done){var pct=Math.round(E.ok/E.list.length*100);
+    var h='<h1>Exam result</h1><div class="tiles"><div class="tile"><b>'+pct+'%</b><span>'+E.ok+' of '+E.list.length+' correct</span></div><div class="tile"><b>'+(pct>=70?'Pass':'Below 70%')+'</b><span>Pass mark 70%</span></div></div>'+ad('exam result')+'<h2>By topic, weakest first</h2><div class="list">';
+    Object.keys(E.by).sort(function(a,b){return E.by[a].ok/E.by[a].n-E.by[b].ok/E.by[b].n}).forEach(function(k){var b=E.by[k],p=Math.round(b.ok/b.n*100);
+      h+='<div class="item"><div class="row spread"><span class="t">'+esc(BANK.topics[k].name)+'</span><span class="muted">'+b.ok+'/'+b.n+'</span></div><div class="bar"><i class="'+(p>=70?'good':p>=40?'warn':'bad')+'" style="width:'+p+'%"></i></div></div>'});
+    h+='</div><h2>Review</h2>';
+    E.list.forEach(function(it,i){var a=E.ans[i];var right=a!==undefined&&it.opts[a]===it.q.a;
+      h+='<div class="card"><p class="verdict '+(right?'ok':'no')+'">'+(i+1)+'. '+(a===undefined?'Not answered':right?'Correct':'Incorrect')+'</p><p class="q">'+esc(it.q.q)+'</p>'+(a!==undefined&&!right?'<p class="muted">Your answer: '+esc(it.opts[a])+'</p>':'')+'<p>Answer: '+esc(it.q.a)+'</p><p class="explain">'+esc(it.q.x)+'</p></div>'});
+    return h+'<div class="row"><button class="primary" data-act="x-new">New exam</button></div>'}
+  var it=E.list[E.i],left=Math.max(0,Math.round((E.end-Date.now())/1000));
+  var h='<div class="row spread"><h1>Mock exam</h1><span id="timer" class="timer'+(left<60?' low':'')+'">'+fmt(left)+'</span></div>';
+  h+='<div class="card"><span class="muted">Question '+(E.i+1)+' of '+E.list.length+'</span><p class="q">'+esc(it.q.q)+'</p><div class="opts">';
+  it.opts.forEach(function(o,i){h+='<button class="opt'+(E.ans[E.i]===i?' sel':'')+'" data-act="x-pick" data-i="'+i+'">'+esc(o)+'</button>'});
+  h+='</div><div class="row spread"><button data-act="x-prev"'+(E.i?'':' disabled')+'>Previous</button><button data-act="x-nextq"'+(E.i<E.list.length-1?'':' disabled')+'>Next</button></div></div>';
+  h+='<div class="grid">';E.list.forEach(function(_,i){h+='<button class="'+(E.ans[i]!==undefined?'done':'')+(i===E.i?' cur':'')+'" data-act="x-jump" data-i="'+i+'">'+(i+1)+'</button>'});
+  var un=E.list.length-Object.keys(E.ans).length;
+  h+='</div><div class="row"><button class="primary" data-act="x-submit">Submit exam</button><span class="muted">'+(E.confirm?'Tap Submit again to confirm. ':'')+un+' unanswered</span></div>';
+  return h}
+
+/* ---------- Interview ---------- */
+function vInterview(){var list=BANK.iv.filter(match);
+  var h='<h1>Interview preparation</h1><p class="muted">Say your answer aloud first, then reveal the model answer and rate yourself.</p>'+filterBar(false);
+  if(!list.length)return h+'<div class="card"><p>No interview questions match these filters.</p></div>';
+  h+='<div class="list">';
+  list.forEach(function(x){var st=S.iv[x.id];
+    h+='<div class="card">'+tags(x)+'<p class="q">'+esc(x.q)+'</p>';
+    if(IVopen[x.id])h+='<p class="explain answer">'+esc(x.a)+'</p><div class="row"><button data-act="iv-rate" data-id="'+x.id+'" data-v="1">I can answer this</button><button data-act="iv-rate" data-id="'+x.id+'" data-v="0">Needs review</button></div>';
+    else h+='<div class="row"><button data-act="iv-open" data-id="'+x.id+'">Show model answer</button>'+(st!==undefined?'<span class="pill '+(st?'l1':'l3')+'">'+(st?'Confident':'Needs review')+'</span>':'')+'</div>';
+    h+='</div>'});
+  return h+'</div>'}
+
+/* ---------- Flashcards ---------- */
+function startCards(){var a=BANK.q.filter(match).map(function(q){return {id:q.id,t:q.t,lv:q.lv,f:q.q,b:q.a+'\n\n'+q.x}});
+  var b=BANK.iv.filter(match).map(function(q){return {id:q.id,t:q.t,lv:q.lv,f:q.q,b:q.a}});
+  C={list:shuffle(a.concat(b)),i:0,flip:false}}
+function vCards(){if(!C)startCards();
+  var h='<h1>Flashcards</h1>'+filterBar(false);
+  if(!C.list.length)return h+'<div class="card"><p>No cards match these filters.</p></div>';
+  if(C.i>=C.list.length)return h+'<div class="card"><h2>Deck finished</h2><div class="row"><button class="primary" data-act="c-restart">Shuffle and restart</button></div></div>';
+  var c=C.list[C.i];
+  h+='<div class="card flash"><span class="muted">Card '+(C.i+1)+' of '+C.list.length+'</span>'+tags(c)+'<p class="q">'+esc(c.f)+'</p>'+(C.flip?'<p class="explain answer">'+esc(c.b)+'</p>':'')+'</div>';
+  h+='<div class="row">'+(C.flip?'<button class="primary" data-act="c-next">Next card</button>':'<button class="primary" data-act="c-flip">Show answer</button><button data-act="c-next">Skip</button>')+'</div>';
+  return h}
+
+/* ---------- Progress ---------- */
+function vProgress(){var seen=0,ok=0,att=0,cor=0;
+  BANK.q.forEach(function(q){var s=S.st[q.id];if(s){seen++;if(s.l)ok++;att+=s.s;cor+=s.c}});
+  var ivc=BANK.iv.filter(function(x){return S.iv[x.id]===1}).length;
+  var h='<h1>Progress</h1><div class="tiles"><div class="tile"><b>'+seen+'/'+BANK.q.length+'</b><span>Questions attempted</span></div><div class="tile"><b>'+(att?Math.round(cor/att*100):0)+'%</b><span>Accuracy over all attempts</span></div><div class="tile"><b>'+ivc+'/'+BANK.iv.length+'</b><span>Interview answers confident</span></div><div class="tile"><b>'+S.exams.length+'</b><span>Mock exams taken</span></div></div>';
+  var rows=topicList('all').map(function(t){var a=0,c=0,n=0,d=0;BANK.q.forEach(function(q){if(q.t!==t.id)return;n++;var s=S.st[q.id];if(s){d++;a+=s.s;c+=s.c}});return {t:t,n:n,d:d,acc:a?c/a:null}});
+  var weak=rows.filter(function(r){return r.acc!==null&&r.acc<0.7}).sort(function(a,b){return a.acc-b.acc}).slice(0,5);
+  h+='<h2>Weakest topics</h2>';
+  if(!weak.length)h+='<p class="muted">Nothing below 70% yet. Answer more questions to see weak areas here.</p>';
+  else{h+='<div class="list">';weak.forEach(function(r){h+='<button class="item" data-act="go-practice" data-t="'+r.t.id+'"><div class="row spread"><span class="t">'+esc(r.t.name)+'</span><span class="muted">'+Math.round(r.acc*100)+'%</span></div><div class="bar"><i class="bad" style="width:'+Math.round(r.acc*100)+'%"></i></div></button>'});h+='</div>'}
+  Object.keys(TRACKS).forEach(function(tr){h+='<h2>'+TRACKS[tr]+'</h2><div class="list">';
+    rows.filter(function(r){return r.t.track===tr}).forEach(function(r){var p=r.n?Math.round(r.d/r.n*100):0;
+      h+='<div class="item"><div class="row spread"><span class="t">'+esc(r.t.name)+'</span><span class="muted">'+r.d+'/'+r.n+' attempted'+(r.acc!==null?', '+Math.round(r.acc*100)+'% accurate':'')+'</span></div><div class="bar"><i style="width:'+p+'%"></i></div></div>'});
+    h+='</div>'});
+  h+='<h2>Exam history</h2>';
+  if(!S.exams.length)h+='<p class="muted">No mock exams yet.</p>';
+  else{h+='<div class="list">';S.exams.forEach(function(e){h+='<div class="item"><div class="row spread"><span class="t">'+esc(e.scope)+'</span><span class="muted">'+esc(e.d)+'</span></div><span>'+e.ok+' of '+e.n+' correct ('+Math.round(e.ok/e.n*100)+'%)</span></div>'});h+='</div>'}
+  h+='<p class="muted">Progress is saved in this browser on this device only.</p><div class="row"><button data-act="reset">'+(confirmReset?'Tap again to erase all progress':'Reset progress')+'</button></div>';
+  return h}
+
+/* ---------- Shell ---------- */
+function render(){
+  document.getElementById('nav').innerHTML=VIEWS.map(function(v){return '<a href="#'+v[0]+'"'+(v[0]===view?' class="on"':'')+'>'+v[1]+'</a>'}).join('');
+  document.getElementById('count').textContent=BANK.q.length+' questions, '+BANK.iv.length+' interview';
+  var fn={learn:vLearn,practice:vPractice,exam:vExam,interview:vInterview,cards:vCards,progress:vProgress}[view];
+  main.innerHTML=fn();
+  if(view==='exam'&&E&&!E.done&&!tick)tick=setInterval(function(){var left=Math.round((E.end-Date.now())/1000);
+    if(left<=0){finishExam();render();return}var el=document.getElementById('timer');if(el){el.textContent=fmt(left);el.className='timer'+(left<60?' low':'')}},1000);
+}
+function route(){var h=(location.hash||'').slice(1);view=VIEWS.some(function(v){return v[0]===h})?h:'learn';if(view!=='progress')confirmReset=false;render();}
+window.addEventListener('hashchange',function(){route();window.scrollTo(0,0)});
+function go(v){if(location.hash==='#'+v){view=v;render()}else location.hash=v;window.scrollTo(0,0)}
+function setTopic(id){var t=BANK.topics[id];F.track=t.track;F.topic=id;F.lv=0;F.mode='all';P=null;C=null}
+
+main.addEventListener('change',function(e){var f=e.target.getAttribute('data-f');if(!f)return;var v=e.target.value;
+  if(f==='f-track'){F.track=v;F.topic='all'} else if(f==='f-topic')F.topic=v; else if(f==='f-lv')F.lv=+v; else if(f==='f-mode')F.mode=v;
+  else if(f==='x-scope')EX.scope=v; else if(f==='x-n')EX.n=+v;
+  P=null;C=null;render()});
+main.addEventListener('click',function(e){var b=e.target.closest('[data-act]');if(!b)return;var a=b.getAttribute('data-act'),d=b.dataset;
+  if(a==='open'){openTopic=d.t;window.scrollTo(0,0)}
+  else if(a==='back')openTopic=null;
+  else if(a==='dg'){var dn=+d.n,dd=+d.d,dc=DG[dn],dl=BANK.dgl[dn].steps.length;
+    if(dd===0)delete DG[dn];else if(dc===undefined)DG[dn]=0;else{dc+=dd;if(dc>=dl)delete DG[dn];else DG[dn]=Math.max(0,dc)}}
+  else if(a==='go-practice'){setTopic(d.t);go('practice');return}
+  else if(a==='go-interview'){setTopic(d.t);go('interview');return}
+  else if(a==='p-pick'){if(P.pick!==null)return;P.pick=+d.i;var it=P.list[P.i],ok=it.opts[P.pick]===it.q.a;P.n++;if(ok)P.ok++;record(it.q,ok)}
+  else if(a==='p-next'){P.i++;P.pick=null;window.scrollTo(0,0)}
+  else if(a==='p-restart')P=null;
+  else if(a==='bm'){if(S.bm[d.id])delete S.bm[d.id];else S.bm[d.id]=1;save()}
+  else if(a==='x-start'){var pool=shuffle(examPool()).slice(0,EX.n);var lab=EX.scope==='all'?'All tracks':EX.scope.indexOf('t:')===0?TRACKS[EX.scope.slice(2)]:EX.scope.slice(2);
+    E={list:pool.map(withOpts),ans:{},i:0,end:Date.now()+pool.length*60000,done:false,label:lab,confirm:false}}
+  else if(a==='x-pick'){E.ans[E.i]=+d.i;E.confirm=false}
+  else if(a==='x-prev')E.i--;
+  else if(a==='x-nextq')E.i++;
+  else if(a==='x-jump')E.i=+d.i;
+  else if(a==='x-submit'){if(E.confirm||Object.keys(E.ans).length===E.list.length){finishExam();window.scrollTo(0,0)}else E.confirm=true}
+  else if(a==='x-new'){stopTick();E=null}
+  else if(a==='iv-open')IVopen[d.id]=1;
+  else if(a==='iv-rate'){S.iv[d.id]=+d.v;delete IVopen[d.id];save()}
+  else if(a==='c-flip')C.flip=true;
+  else if(a==='c-next'){C.i++;C.flip=false}
+  else if(a==='c-restart')C=null;
+  else if(a==='reset'){if(confirmReset){S={st:{},bm:{},iv:{},exams:[]};save();confirmReset=false;P=null}else confirmReset=true}
+  render()});
+route();
+})();
+</script>
+</body>
+</html>
