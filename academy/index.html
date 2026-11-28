@@ -194,7 +194,7 @@ var BANK={topics:{},q:[],iv:[],lessons:[],sum:{},refs:{},dg:{},dgl:[],
 </header>
 <main id="main"></main>
 <footer class="site">
-  <div class="row"><a href="https://www.youtube.com/@GopinathKarthikeyanSRE" rel="noopener">YouTube</a><a href="https://www.instagram.com/karthikeyangopinath" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/gopinath-karthikeyan-sre" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/GopinathKarthikeyann" rel="noopener">Facebook</a><a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog</a></div>
+  <div class="row"><a href="https://www.youtube.com/@winopsacademy" rel="noopener">YouTube</a><a href="https://www.instagram.com/karthikeyangopinath" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/gopinath-karthikeyan-sre" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/GopinathKarthikeyann" rel="noopener">Facebook</a><a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog</a></div>
   <div class="row"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/disclaimer.html">Disclaimer</a><a href="/contact.html">Contact</a></div>
   <p class="fine">WinOps Academy is a free learning project founded by <a href="https://gopinathkarthikeyan-i.github.io/">Gopinath Karthikeyan</a>, Windows SRE. Not affiliated with or endorsed by Microsoft, Amazon Web Services or any certification body. Questions are original practice items, not real exam questions. Your progress is saved only in this browser.</p>
 </footer>
@@ -274,7 +274,7 @@ function vLearn(){
     ls.forEach(function(l){var k=l.t+'|'+l.title;
       h+='<div class="card lesson"><h2>'+esc(l.title)+'</h2>'+(BANK.sum[k]?'<p class="plain"><b>In simple words.</b> '+esc(BANK.sum[k])+'</p>':'')
         +(BANK.dg[k]||[]).map(diagram).join('')+body(l.body)+refs(BANK.refs[k])+'</div>'});
-    h+=ad('end of lesson')+'<p class="cta">Like short video tips? <a href="https://www.youtube.com/@GopinathKarthikeyanSRE" rel="noopener">WinOps Academy on YouTube</a> · <a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog with full scripts</a></p>';
+    h+=ad('end of lesson')+'<p class="cta">Like short video tips? <a href="https://www.youtube.com/@winopsacademy" rel="noopener">WinOps Academy on YouTube</a> · <a href="https://gopinathkarthikeyan-i.github.io/blog/">Blog with full scripts</a></p>';
     h+='<div class="row"><button class="primary" data-act="go-practice" data-t="'+t.id+'">Practice '+nq+' questions</button><button data-act="go-interview" data-t="'+t.id+'">'+ni+' interview questions</button></div>';
     return h}
   var h='<h1>Concepts by track</h1><p class="muted">Read the lesson, then practice the topic. Start at the top of a track and work down.</p>';
