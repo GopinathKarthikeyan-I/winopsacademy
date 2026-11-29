@@ -1,0 +1,96 @@
+ad-structure:
+  title: 'Active Directory structure: forest, domain, domain controllers, OUs, users, groups and GPOs'
+  en: A forest holds one or more domains. Domain controllers share the database; OUs organise objects so you can delegate and link GPOs.
+  ta: ஒரு forest-ல் domains இருக்கும். DC-கள் database-ஐ பகிர்கின்றன; OU-கள் objects-ஐ ஒழுங்குபடுத்தி, delegation மற்றும் GPO link செய்ய உதவுகின்றன.
+dns-resolution:
+  title: 'How a DNS name is resolved: client, Windows DNS server, root, TLD and authoritative servers'
+  en: Your PC asks its DNS server (1). If the answer isn’t cached or in a local zone, the server walks root → TLD → authoritative (2–4), then returns and caches the answer (5).
+  ta: PC தன் DNS server-ஐ கேட்கிறது (1). Cache அல்லது local zone-ல் இல்லை என்றால், server root → TLD → authoritative வரை கேட்டு (2–4), பதிலை cache செய்து திருப்பித் தருகிறது (5).
+dhcp-dora:
+  title: 'DHCP DORA process: Discover, Offer, Request, Acknowledge'
+  en: 'DORA: the client broadcasts Discover, the server Offers an address, the client Requests it and the server Acknowledges with a lease.'
+  ta: 'DORA: client Discover broadcast செய்கிறது, server ஒரு address-ஐ Offer செய்கிறது, client அதை Request செய்கிறது, server lease உடன் Acknowledge செய்கிறது.'
+gpo-lsdou:
+  title: 'Group Policy processing order: Local, Site, Domain, OU, child OU – last applied wins'
+  en: Windows applies policies Local → Site → Domain → OU → child OU. A setting from a later GPO overrides an earlier one unless the earlier link is Enforced.
+  ta: Windows policies-ஐ Local → Site → Domain → OU → child OU வரிசையில் apply செய்கிறது. Enforced இல்லையென்றால், பின்னால் வரும் GPO முந்தையதை override செய்யும்.
+iis-request-flow:
+  title: 'How IIS serves a request: HTTP.sys, site binding, application pool and worker process'
+  en: HTTP.sys receives the request, matches it to a site by its binding, and hands it to the site’s application pool, where w3wp.exe runs the code under the pool identity.
+  ta: HTTP.sys request-ஐ பெற்று, binding மூலம் site-ஐ கண்டுபிடித்து, அதன் application pool-க்கு அனுப்புகிறது; அங்கே w3wp.exe pool identity-யில் code-ஐ இயக்குகிறது.
+patch-cycle:
+  title: Monthly Windows Server patching cycle
+  en: 'A repeatable monthly routine: test new updates, run pre-checks, install in waves, verify after the reboot and report – then start again next month.'
+  ta: 'ஒவ்வொரு மாதமும்: updates-ஐ test செய், pre-checks, waves-ஆக install, reboot-க்கு பின் verify, report – அடுத்த மாதம் மீண்டும்.'
+ps-pipeline:
+  title: The PowerShell pipeline passes objects from one command to the next
+  en: Each command receives objects, filters or shapes them, and passes objects on. Format and export only at the end.
+  ta: ஒவ்வொரு command-உம் objects-ஐ பெற்று, filter செய்து, அடுத்ததற்கு objects-ஆகவே அனுப்புகிறது. Format/export கடைசியில் மட்டும்.
+ps-remoting:
+  title: PowerShell remoting with Invoke-Command across many servers over WinRM
+  en: Invoke-Command sends the script block to many servers over WinRM in parallel and returns objects tagged with PSComputerName.
+  ta: Invoke-Command script block-ஐ WinRM மூலம் பல servers-க்கு ஒரே நேரத்தில் அனுப்பி, PSComputerName உடன் objects-ஐ திருப்பித் தருகிறது.
+git-branch-pr:
+  title: Git feature branch and pull request flow into a protected main branch
+  en: Work happens on a short-lived branch. A pull request gets review and automatic checks before the change is merged into main.
+  ta: மாற்றங்கள் ஒரு சிறிய branch-ல் நடக்கும். Pull request-ல் review, checks முடிந்த பிறகே main-ல் merge ஆகும்.
+jenkins-agents:
+  title: Jenkins controller schedules jobs and agents run them against servers
+  en: The controller decides what runs and keeps the history; agents with the right tools and network access do the work.
+  ta: Controller எதை இயக்குவது என்று முடிவு செய்து history-ஐ வைத்திருக்கும்; சரியான tools, network உள்ள agents வேலையை செய்யும்.
+ansible-architecture:
+  title: Ansible control node with inventory, group_vars and playbook managing Windows and Linux hosts
+  en: The control node reads the inventory and variables, then runs playbook tasks on each host – no agent needed on the servers.
+  ta: Control node inventory, variables-ஐ படித்து, ஒவ்வொரு host-லும் playbook tasks-ஐ இயக்குகிறது – servers-ல் agent தேவையில்லை.
+ansible-rolling:
+  title: Rolling patching with Ansible serial batches and a failure limit
+  en: Patch a small canary batch first, check health, then widen the batches. A failure limit stops the run before a bad update reaches every server.
+  ta: முதலில் சிறிய batch, health check, பிறகு பெரிய batches. Failure limit, தவறான update எல்லா servers-க்கும் போகாமல் நிறுத்தும்.
+monitoring-signals:
+  title: 'Monitoring: metrics, logs and traces feed golden signals, dashboards and alerts'
+  en: Collect metrics, logs and traces; watch the four golden signals; use dashboards for understanding and alerts only for problems that need action now.
+  ta: Metrics, logs, traces சேகரித்து, golden signals-ஐ கவனியுங்கள்; புரிதலுக்கு dashboards, உடனடி செயல் தேவைப்படும்போது மட்டும் alerts.
+wef:
+  title: 'Windows Event Forwarding: Group Policy, source servers and the collector'
+  en: Group Policy points servers at a collector; a subscription decides which events they push. Everything lands in one Forwarded Events log.
+  ta: Group Policy servers-ஐ collector பக்கம் காட்டுகிறது; எந்த events அனுப்ப வேண்டும் என்று subscription தீர்மானிக்கும். எல்லாம் ஒரே Forwarded Events log-ல்.
+prometheus-stack:
+  title: Prometheus scrapes windows_exporter; Grafana shows dashboards; Alertmanager sends alerts
+  en: Prometheus pulls metrics from each server’s exporter, stores them and evaluates alert rules. Grafana graphs the data; Alertmanager routes alerts to people.
+  ta: Prometheus ஒவ்வொரு server-ன் exporter-இலிருந்து metrics எடுத்து, store செய்து, alert rules-ஐ check செய்கிறது. Grafana graphs; Alertmanager alerts-ஐ ஆட்களுக்கு அனுப்புகிறது.
+error-budget:
+  title: 'SLO and error budget: 99.9% over 30 days allows about 43 minutes of failure'
+  en: An SLO of 99.9% leaves 0.1% – about 43 minutes in 30 days – as the error budget. How much is left decides between shipping changes and fixing reliability.
+  ta: 99.9% SLO என்றால் 0.1% – 30 நாட்களில் சுமார் 43 நிமிடம் – error budget. மீதம் எவ்வளவு என்பதைப் பொறுத்து changes அல்லது reliability வேலை.
+cicd-pipeline:
+  title: 'A CI/CD pipeline for infrastructure: commit, test, build, deploy to lab, approve, deploy to production, verify'
+  en: CI checks every change automatically; CD moves the same tested package through lab and, after approval, into production.
+  ta: CI ஒவ்வொரு change-ஐயும் தானாக check செய்கிறது; CD அதே tested package-ஐ lab, பிறகு approval-க்கு பின் production-க்கு கொண்டு செல்கிறது.
+container-vs-vm:
+  title: 'Virtual machines versus containers: what each one shares'
+  en: Each VM carries its own operating system; containers share the host’s kernel and package only the app and its libraries.
+  ta: ஒவ்வொரு VM-க்கும் சொந்த OS; containers host kernel-ஐ பகிர்ந்து app, libraries மட்டும் கொண்டிருக்கும்.
+k8s-blocks:
+  title: 'Kubernetes building blocks: ingress, service, nodes, pods, deployment and control plane'
+  en: Users reach an Ingress, which routes to a Service; the Service load-balances across pods that a Deployment keeps running on the nodes.
+  ta: Users Ingress-ஐ அடைகிறார்கள்; அது Service-க்கு அனுப்புகிறது; Service, Deployment இயக்கும் pods-க்கு load-balance செய்கிறது.
+terraform-flow:
+  title: 'Terraform workflow: write code, init, plan, apply, with remote state'
+  en: Write the desired state in code, review the plan, then apply. Terraform records what it manages in a remote, locked state file.
+  ta: தேவையான நிலையை code-ல் எழுதி, plan-ஐ review செய்து, apply செய்யுங்கள். Terraform நிர்வகிப்பதை remote, lock செய்த state file-ல் பதிவு செய்யும்.
+boot-process:
+  title: Windows Server boot process from UEFI firmware to the logon screen
+  en: Firmware hands over to Boot Manager, which reads the BCD and starts the OS loader; the kernel then starts drivers, sessions, core services and finally the logon screen.
+  ta: Firmware → Boot Manager (BCD) → OS loader → kernel → drivers, sessions, core services → கடைசியாக logon screen.
+kerberos-logon:
+  title: 'Domain logon with Kerberos: TGT, service ticket and access to a file server'
+  en: The PC proves the user’s identity to the KDC and gets a TGT, swaps it for a service ticket for FS01, and presents that ticket to the file server.
+  ta: PC user அடையாளத்தை KDC-க்கு நிரூபித்து TGT பெறுகிறது, அதை FS01-க்கான service ticket-ஆக மாற்றி, file server-க்கு காட்டுகிறது.
+dc-locator:
+  title: 'DC locator: how a Windows client finds a domain controller in its site'
+  en: Clients find DCs through DNS SRV records, then an LDAP ping picks a responsive DC – preferably in the client’s own AD site.
+  ta: Client-கள் DNS SRV records மூலம் DC-களை கண்டுபிடித்து, LDAP ping மூலம் பதில் தரும் DC-ஐ தேர்வு செய்கின்றன – முடிந்தவரை அதே AD site-ல்.
+ad-replication:
+  title: Active Directory replication within a site and between sites through bridgehead servers
+  en: Within a site, DCs notify each other of changes within seconds. Between sites, bridgehead DCs replicate over site links on a schedule.
+  ta: Site-க்குள் DC-கள் சில விநாடிகளில் மாற்றங்களை பகிர்கின்றன. Sites இடையே bridgehead DC-கள் site link schedule படி replicate செய்கின்றன.
