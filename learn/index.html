@@ -1,0 +1,78 @@
+---
+layout: base
+title: "Learn – free Windows Server, PowerShell, Git, Jenkins & Ansible guides"
+description: "Step-by-step guides for Windows admins moving into automation, DevOps, Cloud and SRE – organised by category and level, with practice questions for every topic."
+---
+<header class="pagehead"><div class="wrap">
+  <p class="crumbs">Learn</p>
+  <h1>Learn, step by step</h1>
+  <p class="lead">Clear guides for Windows admins moving into automation, DevOps, Cloud and SRE. Pick a category, follow a learning path, or search.</p>
+</div></header>
+
+<section class="block" style="padding-bottom:10px"><div class="wrap">
+  <label for="q" style="position:absolute;left:-9999px">Search guides</label>
+  <input id="q" class="search" type="search" placeholder="Search guides – e.g. RDP, Jenkins, roles, Git…" autocomplete="off">
+  <div id="results" hidden></div>
+</div></section>
+
+<section class="block" id="browse"><div class="wrap">
+  <h2>Categories</h2>
+  <p class="sub">Every category goes from beginner to advanced.</p>
+  <div class="cards cats">
+    {% for c in site.data.categories %}
+    {% assign n = site.guides | where: "category", c.slug | size %}
+    <a class="card" href="{{ '/learn/' | append: c.slug | append: '/' | relative_url }}">
+      <span class="ico" aria-hidden="true">{{ c.icon }}</span>
+      <h3>{{ c.name }}</h3>
+      <p>{{ c.desc }}</p>
+      <span class="count">{% if n > 0 %}{{ n }} guide{% if n > 1 %}s{% endif %}{% else %}Coming soon{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+  <h2>Learning paths</h2>
+  <p class="sub">Topics that build on each other, in the right order.</p>
+  {% for lp in site.data.paths %}
+  {% assign parts = site.guides | where: "path", lp.id | sort: "part" %}
+  <div class="path">
+    <span class="pill">{{ lp.level }}</span><span class="pill">{{ lp.parts }} parts</span>
+    <h3>{{ lp.title }}</h3>
+    <p>{{ lp.desc }}</p>
+    <ol>
+      {% for i in (1..lp.parts) %}{% assign g = parts | where: "part", i | first %}
+      <li>{% if g %}<a href="{{ g.url | relative_url }}">{{ g.title }}</a>{% else %}<span class="soon">Part {{ i }} – coming soon</span>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+</div></section>
+
+{% assign latest = site.guides | sort: "date" | reverse %}
+{% if latest.size > 0 %}
+<section class="block" style="padding-top:0"><div class="wrap">
+  <h2>Latest guides</h2>
+  <div class="cards">
+    {% for g in latest limit:6 %}{% assign c = site.data.categories | where: "slug", g.category | first %}
+    <a class="card" href="{{ g.url | relative_url }}"><span class="pill lv-{{ g.level }}">{{ g.level }}</span><span class="pill">{{ c.name }}</span><h3>{{ g.title }}</h3><p>{{ g.description | truncate: 130 }}</p></a>
+    {% endfor %}
+  </div>
+</div></section>
+{% endif %}
+
+<script>
+var GUIDES=[{% for g in site.guides %}{% assign c = site.data.categories | where: "slug", g.category | first %}{% capture kw %}{% if g.tags %}{{ g.tags | join: ' ' }}{% endif %} {% if g.keywords %}{{ g.keywords | join: ' ' }}{% endif %}{% endcapture %}{"t":{{ g.title | jsonify }},"u":{{ g.url | relative_url | jsonify }},"d":{{ g.description | jsonify }},"c":{{ c.name | jsonify }},"l":{{ g.level | jsonify }},"k":{{ kw | strip | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}];
+(function(){
+  var q=document.getElementById('q'),out=document.getElementById('results');
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+  q.addEventListener('input',function(){
+    var words=q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if(!words.length){out.hidden=true;out.innerHTML='';return}
+    var hits=GUIDES.filter(function(g){var hay=(g.t+' '+g.d+' '+g.c+' '+g.l+' '+g.k).toLowerCase();return words.every(function(w){return hay.indexOf(w)>-1})});
+    out.hidden=false;
+    out.innerHTML=hits.length?'<div class="cards">'+hits.map(function(g){return '<a class="card" href="'+esc(g.u)+'"><span class="pill lv-'+esc(g.l)+'">'+esc(g.l)+'</span><span class="pill">'+esc(g.c)+'</span><h3>'+esc(g.t)+'</h3><p>'+esc(g.d)+'</p></a>'}).join('')+'</div>'
+      :'<p class="empty">No guide matches yet. Try another word, or <a href="{{ '/academy/' | relative_url }}">practise questions in the app</a>.</p>';
+  });
+})();
+</script>
