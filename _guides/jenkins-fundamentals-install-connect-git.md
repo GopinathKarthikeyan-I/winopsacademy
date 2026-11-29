@@ -1,6 +1,6 @@
 ---
 title: "Jenkins for Windows Admins: Install Jenkins and Run Your First Pipeline from Git"
-description: "Learn what Jenkins actually does, install it on Ubuntu, connect it to your private GitHub repo and write a first Jenkinsfile that checks every PowerShell script before it reaches a server – step by step."
+description: "Jenkins basics: install it on Ubuntu, connect a private GitHub repo, and write a first Jenkinsfile that checks your PowerShell scripts. Step by step."
 category: jenkins
 level: Beginner
 series: git-jenkins-ansible

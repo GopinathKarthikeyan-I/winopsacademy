@@ -1,6 +1,6 @@
 ---
 title: "Linux SSH Keys and Server Hardening Basics"
-description: "Set up SSH key login, disable password and root login safely, and apply the core Linux hardening steps: updates, firewall, fail2ban, least-privilege sudo and auditing."
+description: "Set up SSH key login, disable password and root login safely, and harden Linux servers with updates, firewall, fail2ban, sudo and auditing."
 category: linux
 level: Advanced
 order: 7

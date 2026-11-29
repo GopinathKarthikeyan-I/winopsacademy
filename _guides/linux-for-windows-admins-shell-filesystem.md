@@ -1,6 +1,6 @@
 ---
 title: "Linux for Windows Admins: The Shell and the Filesystem"
-description: "A friendly start to Linux for people who know Windows: how the filesystem is laid out, the commands you'll use every day, and how they map to what you already know."
+description: "Linux for Windows admins: how the filesystem is laid out, the shell commands you'll use daily, and how they map to what you know on Windows."
 category: linux
 level: Beginner
 order: 1

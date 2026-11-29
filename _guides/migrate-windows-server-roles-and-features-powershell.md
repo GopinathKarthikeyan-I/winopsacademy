@@ -1,6 +1,6 @@
 ---
 title: "Migrate Windows Server Roles and Features to a New Server with PowerShell"
-description: "Export the roles and features installed on an old Windows server, compare them with the new one, and install only what's missing – with a report, a dry run and the role settings you still have to move by hand."
+description: "Export roles and features from an old Windows server, compare with the new one and install what's missing with PowerShell, using a dry run and report."
 tags: [PowerShell, Windows Server, Migration, Server Roles, Automation, SRE, SysAdmin]
 keywords: [windows server role migration, migrate roles and features, get-windowsfeature export, install-windowsfeature from csv, compare windows features two servers, windows server 2025 migration, vmware to cloud windows migration]
 read_time: 8

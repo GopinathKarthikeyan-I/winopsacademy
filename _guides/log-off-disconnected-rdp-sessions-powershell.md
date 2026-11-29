@@ -1,6 +1,6 @@
 ---
 title: "Log Off Disconnected RDP Sessions on Windows Servers with PowerShell"
-description: "Find disconnected Remote Desktop sessions across many Windows servers with quser and PowerShell, report first, then log off stale ones safely – and run it from Jenkins."
+description: "Find disconnected RDP sessions across many Windows servers with quser and PowerShell, report first, then log off stale ones safely from Jenkins."
 tags: [PowerShell, Windows Server, RDP, Remote Desktop, Automation, Jenkins, SRE, SysAdmin]
 keywords: [log off disconnected rdp sessions, quser, logoff command, powershell rdp sessions, windows server slow, remote desktop session management, disconnected sessions powershell script]
 read_time: 7

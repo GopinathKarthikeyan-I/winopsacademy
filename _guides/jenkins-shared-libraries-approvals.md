@@ -1,6 +1,6 @@
 ---
 title: "Jenkins Shared Libraries and Approval Gates for Production Changes"
-description: "Stop copying the same pipeline code into every Jenkinsfile with a shared library, and add input steps, timeouts and lock-based safety so production changes wait for a human."
+description: "Reuse pipeline code with Jenkins shared libraries, and make production changes wait for a human with input steps, timeouts and locks."
 category: jenkins
 level: Advanced
 order: 30

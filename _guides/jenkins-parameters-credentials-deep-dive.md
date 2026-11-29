@@ -1,6 +1,6 @@
 ---
 title: "Jenkins Parameters and Credentials: A Practical Deep Dive"
-description: "Make Jenkins pipelines reusable with string, choice, boolean and password parameters, and handle secrets correctly with withCredentials, credential types and masking."
+description: "Make Jenkins pipelines reusable with string, choice, boolean and password parameters, and handle secrets safely with withCredentials and masking."
 category: jenkins
 level: Intermediate
 order: 20

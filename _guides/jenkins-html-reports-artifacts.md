@@ -1,6 +1,6 @@
 ---
 title: "Jenkins Reports and Artifacts: Publish HTML, CSV and Build History"
-description: "Turn pipeline output into reports people actually read: archive CSV and HTML artifacts, publish HTML reports inside Jenkins, keep the right amount of history, and fail builds on bad results."
+description: "Turn Jenkins pipeline output into useful reports: archive CSV and HTML artifacts, publish HTML reports, keep build history and fail on bad results."
 category: jenkins
 level: Advanced
 order: 31

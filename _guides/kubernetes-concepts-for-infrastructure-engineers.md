@@ -1,6 +1,6 @@
 ---
 title: "Kubernetes Concepts for Infrastructure Engineers"
-description: "Kubernetes explained for people who run servers: clusters, nodes, pods, deployments, services, ingress, config and storage – plus the kubectl commands for day-one troubleshooting."
+description: "Kubernetes for infrastructure engineers: clusters, nodes, pods, deployments, services, ingress and storage, plus kubectl commands for troubleshooting."
 category: cicd-devops
 level: Advanced
 order: 5

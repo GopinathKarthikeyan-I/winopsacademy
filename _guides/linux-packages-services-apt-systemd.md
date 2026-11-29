@@ -1,6 +1,6 @@
 ---
 title: "Linux Packages and Services: apt and systemd for Windows Admins"
-description: "Install, update and remove software with apt, then manage services with systemctl – start, stop, enable at boot, and read their status – mapped to what you know from Windows."
+description: "Install and update software with apt, and manage Linux services with systemctl: start, stop, enable at boot and check status. Mapped to Windows."
 category: linux
 level: Beginner
 order: 3
