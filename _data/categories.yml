@@ -23,6 +23,16 @@
   icon: "📜"
   desc: Inventories, playbooks and modules for managing many Windows servers at once.
   practice: ansible
+- slug: linux
+  name: Linux
+  icon: "🐧"
+  desc: The shell, files, permissions, services and SSH – Linux explained for Windows admins.
+  practice: ""
+- slug: monitoring
+  name: Monitoring
+  icon: "📈"
+  desc: Metrics, logs, alerts, dashboards and SLOs – knowing about problems before users do.
+  practice: monitor
 - slug: cicd-devops
   name: CI/CD & DevOps
   icon: "🔁"
