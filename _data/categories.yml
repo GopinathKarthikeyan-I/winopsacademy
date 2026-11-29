@@ -1,0 +1,40 @@
+- slug: windows-server
+  name: Windows Server
+  icon: "🖥️"
+  desc: Roles, Active Directory, RDP, IIS, patching, troubleshooting and migration.
+  practice: win-core
+- slug: powershell
+  name: PowerShell
+  icon: "⚡"
+  desc: From your first command to remoting, CIM and real automation scripts.
+  practice: ps-basic
+- slug: git
+  name: Git
+  icon: "🌿"
+  desc: Version control for admins – repos, branches, pull requests and keeping scripts safe.
+  practice: git
+- slug: jenkins
+  name: Jenkins
+  icon: "🔧"
+  desc: Jobs, pipelines, agents and credentials – running your automation on a schedule or a click.
+  practice: jenkins
+- slug: ansible
+  name: Ansible
+  icon: "📜"
+  desc: Inventories, playbooks and modules for managing many Windows servers at once.
+  practice: ansible
+- slug: cicd-devops
+  name: CI/CD & DevOps
+  icon: "🔁"
+  desc: GitHub Actions, CI/CD design, Docker, Kubernetes and Terraform basics.
+  practice: cicd
+- slug: cloud
+  name: Cloud
+  icon: "☁️"
+  desc: Azure and AWS for Windows engineers, and moving servers from VMware to the cloud.
+  practice: aws-core
+- slug: interview-prep
+  name: Interview prep
+  icon: "🎯"
+  desc: How to answer Windows, automation and SRE interview questions with confidence.
+  practice: ""

@@ -1,0 +1,5 @@
+- id: git-jenkins-ansible
+  title: "Git → Jenkins → Ansible: automate Windows servers"
+  desc: A beginner-friendly path from your first Git repo to Jenkins running Ansible playbooks against Windows servers.
+  level: Beginner
+  parts: 3
