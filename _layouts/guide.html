@@ -65,4 +65,11 @@ layout: base
       (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select & copy'});
       setTimeout(function(){b.textContent='Copy'},1800)};pre.appendChild(b)});
 })();
+(function(){
+  var KEY='winops-diagram-lang',root=document.documentElement,btns=document.querySelectorAll('.dg-lang');
+  if(!btns.length)return;
+  function set(ta){root.classList.toggle('lang-ta',ta);btns.forEach(function(b){b.textContent=ta?'English':'தமிழ்'})}
+  try{set(localStorage.getItem(KEY)==='ta')}catch(e){}
+  btns.forEach(function(b){b.onclick=function(){var ta=!root.classList.contains('lang-ta');set(ta);try{localStorage.setItem(KEY,ta?'ta':'en')}catch(e){}}});
+})();
 </script>
