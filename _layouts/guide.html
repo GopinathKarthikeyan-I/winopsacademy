@@ -10,7 +10,7 @@ layout: base
   <p class="meta" style="margin-top:14px">
     {% if page.level %}<span class="pill">{{ page.level }}</span>{% endif %}
     {% if page.read_time %}<span class="pill">{{ page.read_time }} min read</span>{% endif %}
-    {% if page.path %}{% assign lp = site.data.paths | where: "id", page.path | first %}<span class="pill">Part {{ page.part }} of {{ lp.parts }}</span>{% endif %}
+    {% if page.series %}{% assign lp = site.data.paths | where: "id", page.series | first %}<span class="pill">Part {{ page.part }} of {{ lp.parts }}</span>{% endif %}
     <br>By Gopinath Karthikeyan{% if page.last_modified_at %} · Updated {{ page.last_modified_at | date: "%d %b %Y" }}{% elsif page.date %} · {{ page.date | date: "%d %b %Y" }}{% endif %}
   </p>
 </div></div></header>
@@ -36,9 +36,9 @@ layout: base
       </div>
     </article>
 
-    {% if page.path %}
-    {% assign lp = site.data.paths | where: "id", page.path | first %}
-    {% assign parts = site.guides | where: "path", page.path | sort: "part" %}
+    {% if page.series %}
+    {% assign lp = site.data.paths | where: "id", page.series | first %}
+    {% assign parts = site.guides | where: "series", page.series | sort: "part" %}
     {% assign prevp = page.part | minus: 1 %}{% assign nextp = page.part | plus: 1 %}
     <nav class="series" aria-label="{{ lp.title }}">
       {% assign pv = parts | where: "part", prevp | first %}{% assign nx = parts | where: "part", nextp | first %}
