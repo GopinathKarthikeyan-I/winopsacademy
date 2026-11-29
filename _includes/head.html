@@ -1,4 +1,4 @@
-{% if site.preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{% if site.preview or page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B1A2E">
@@ -8,3 +8,5 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<script src="{{ '/assets/firebase-config.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/winops-account.js' | relative_url }}"></script>
