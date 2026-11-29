@@ -1,9 +1,10 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://winopsacademy.com/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://winopsacademy.com/academy/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://winopsacademy.com/about.html</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://winopsacademy.com/privacy.html</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://winopsacademy.com/disclaimer.html</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://winopsacademy.com/contact.html</loc><lastmod>2026-11-29</lastmod></url>
-</urlset>
+{% assign statics = "/,/academy/,/about.html,/contact.html,/privacy.html,/disclaimer.html" | split: "," %}{% for s in statics %}  <url><loc>{{ site.url }}{{ s }}</loc></url>
+{% endfor %}  <url><loc>{{ site.url }}/learn/</loc></url>
+{% for c in site.data.categories %}  <url><loc>{{ site.url }}/learn/{{ c.slug }}/</loc></url>
+{% endfor %}{% for g in site.guides %}  <url><loc>{{ g.url | absolute_url }}</loc>{% if g.last_modified_at %}<lastmod>{{ g.last_modified_at | date_to_xmlschema }}</lastmod>{% elsif g.date %}<lastmod>{{ g.date | date_to_xmlschema }}</lastmod>{% endif %}</url>
+{% endfor %}</urlset>

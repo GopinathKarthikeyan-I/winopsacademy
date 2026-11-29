@@ -1,0 +1,46 @@
+title: WinOps Academy
+description: Free Windows Server, PowerShell, Git, Jenkins, Ansible, DevOps, Cloud and SRE learning – guides, practice questions, mock exams and interview prep.
+url: https://winopsacademy.com
+baseurl: ""
+lang: en_IN
+timezone: Asia/Kolkata
+logo: /assets/og-image.png
+
+author:
+  name: Gopinath Karthikeyan
+  url: https://gopinathkarthikeyan-i.github.io/
+
+social:
+  name: WinOps Academy
+  links:
+    - https://www.youtube.com/@winopsacademy
+    - https://www.linkedin.com/in/gopinath-karthikeyan-sre
+
+plugins:
+  - jekyll-seo-tag
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+collections:
+  guides:
+    output: true
+    permalink: /learn/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: guides
+    values:
+      layout: guide
+      author: Gopinath Karthikeyan
+      image: /assets/og-image.png
+      seo:
+        type: TechArticle
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
