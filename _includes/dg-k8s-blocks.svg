@@ -1,0 +1,46 @@
+<svg class="dg-svg" viewBox="0 0 420 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-k8s-blocks" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-k8s-blocks">Kubernetes building blocks: ingress, service, nodes, pods, deployment and control plane</title><defs><marker id="ah-k8s-blocks" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="105" y="10" width="210" height="50" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="26.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="26.5">Ingress</tspan></text>
+<text class="l-en" x="210.0" y="45.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="45.0">Routes HTTP by host or path</tspan></text>
+<text class="l-ta" x="210.0" y="26.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="26.8">Ingress</tspan></text>
+<text class="l-ta" x="210.0" y="44.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="44.6">Host/path படி HTTP routing</tspan></text>
+<rect x="10" y="76" width="400" height="394" rx="14" fill="none" stroke="#8AA0B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="l-en" x="22.0" y="90.0" font-size="12.0" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="22.0" y="90.0">Cluster</tspan></text>
+<text class="l-ta" x="22.0" y="90.0" font-size="11.4" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="22.0" y="90.0">Cluster</tspan></text>
+<path d="M210.0 62.0 L210.0 102.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-k8s-blocks)"/>
+<rect x="105" y="104" width="210" height="50" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="120.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="120.5">Service</tspan></text>
+<text class="l-en" x="210.0" y="139.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="139.0">Stable address, load-balances</tspan></text>
+<text class="l-ta" x="210.0" y="120.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="120.8">Service</tspan></text>
+<text class="l-ta" x="210.0" y="138.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="138.6">நிலையான address, load-balance</tspan></text>
+<rect x="25" y="176" width="180" height="140" rx="14" fill="none" stroke="#8AA0B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="l-en" x="37.0" y="190.0" font-size="12.0" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="37.0" y="190.0">Node 1</tspan></text>
+<text class="l-ta" x="37.0" y="190.0" font-size="11.4" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="37.0" y="190.0">Node 1</tspan></text>
+<rect x="215" y="176" width="180" height="140" rx="14" fill="none" stroke="#8AA0B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="l-en" x="227.0" y="190.0" font-size="12.0" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="227.0" y="190.0">Node 2</tspan></text>
+<text class="l-ta" x="227.0" y="190.0" font-size="11.4" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="227.0" y="190.0">Node 2</tspan></text>
+<rect x="40" y="204" width="150" height="42" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="115.0" y="225.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="225.0">Pod: web-1</tspan></text>
+<text class="l-ta" x="115.0" y="225.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="225.0">Pod: web-1</tspan></text>
+<rect x="40" y="256" width="150" height="42" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="115.0" y="277.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="277.0">Pod: web-2</tspan></text>
+<text class="l-ta" x="115.0" y="277.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="277.0">Pod: web-2</tspan></text>
+<rect x="230" y="204" width="150" height="42" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="305.0" y="225.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="225.0">Pod: web-3</tspan></text>
+<text class="l-ta" x="305.0" y="225.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="225.0">Pod: web-3</tspan></text>
+<rect x="230" y="256" width="150" height="42" rx="10" fill="#F5F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
+<text class="l-en" x="305.0" y="277.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="305.0" y="277.0">Pod: api-1</tspan></text>
+<text class="l-ta" x="305.0" y="277.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="305.0" y="277.0">Pod: api-1</tspan></text>
+<path d="M210.0 156.0 L115.0 202.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-k8s-blocks)"/>
+<path d="M210.0 156.0 L305.0 202.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-k8s-blocks)"/>
+<rect x="25" y="330" width="370" height="52" rx="10" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="347.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="347.5">Deployment</tspan></text>
+<text class="l-en" x="210.0" y="366.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="366.0">Keeps 3 web pods running, rolls out updates</tspan></text>
+<text class="l-ta" x="210.0" y="347.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="347.8">Deployment</tspan></text>
+<text class="l-ta" x="210.0" y="365.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="365.6">3 web pods-ஐ இயக்கும், updates rollout</tspan></text>
+<rect x="25" y="398" width="370" height="56" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="417.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="417.5">Control plane</tspan></text>
+<text class="l-en" x="210.0" y="436.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="436.0">API server · scheduler · etcd – manages it all</tspan></text>
+<text class="l-ta" x="210.0" y="411.2" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="411.2">Control plane</tspan></text>
+<text class="l-ta" x="210.0" y="428.9" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="428.9">API server · scheduler · etcd –</tspan><tspan x="210.0" y="442.3">எல்லாவற்றையும் நிர்வகிக்கும்</tspan></text>
+</svg>

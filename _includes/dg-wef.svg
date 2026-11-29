@@ -1,0 +1,41 @@
+<svg class="dg-svg" viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-wef" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-wef">Windows Event Forwarding: Group Policy, source servers and the collector</title><defs><marker id="ah-wef" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="15" y="12" width="390" height="52" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="29.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="29.5">Group Policy</tspan></text>
+<text class="l-en" x="210.0" y="48.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="48.0">Tells servers where the collector is</tspan></text>
+<text class="l-ta" x="210.0" y="29.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="29.8">Group Policy</tspan></text>
+<text class="l-ta" x="210.0" y="47.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="47.6">Collector எங்கே என்று servers-க்கு சொல்லும்</tspan></text>
+<path d="M75.0 66.0 L75.0 108.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<path d="M210.0 66.0 L210.0 108.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<path d="M345.0 66.0 L345.0 108.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<rect x="15" y="110" width="120" height="56" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="75.0" y="129.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="129.5">SRV01</tspan></text>
+<text class="l-en" x="75.0" y="148.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="148.0">Source server</tspan></text>
+<text class="l-ta" x="75.0" y="129.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="129.8">SRV01</tspan></text>
+<text class="l-ta" x="75.0" y="147.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="147.6">Source server</tspan></text>
+<path d="M75.0 168.0 L75.0 242.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<rect x="150" y="110" width="120" height="56" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="129.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="129.5">SRV02</tspan></text>
+<text class="l-en" x="210.0" y="148.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="148.0">Source server</tspan></text>
+<text class="l-ta" x="210.0" y="129.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="129.8">SRV02</tspan></text>
+<text class="l-ta" x="210.0" y="147.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="147.6">Source server</tspan></text>
+<path d="M210.0 168.0 L210.0 242.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<rect x="285" y="110" width="120" height="56" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="345.0" y="129.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="129.5">DC01</tspan></text>
+<text class="l-en" x="345.0" y="148.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="148.0">Source server</tspan></text>
+<text class="l-ta" x="345.0" y="129.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="129.8">DC01</tspan></text>
+<text class="l-ta" x="345.0" y="147.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="147.6">Source server</tspan></text>
+<path d="M345.0 168.0 L345.0 242.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<g class="lbl">
+<text class="l-en" x="210.0" y="205.0" font-size="11.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="205.0">Events pushed over WinRM (Kerberos)</tspan></text>
+<text class="l-ta" x="210.0" y="205.0" font-size="10.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="205.0">WinRM மூலம் events push (Kerberos)</tspan></text>
+</g>
+<rect x="15" y="244" width="390" height="60" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="265.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="265.5">WEC collector</tspan></text>
+<text class="l-en" x="210.0" y="284.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="284.0">Subscription → Forwarded Events log</tspan></text>
+<text class="l-ta" x="210.0" y="265.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="265.8">WEC collector</tspan></text>
+<text class="l-ta" x="210.0" y="283.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="283.6">Subscription → Forwarded Events log</tspan></text>
+<path d="M210.0 306.0 L210.0 336.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-wef)"/>
+<rect x="60" y="338" width="300" height="50" rx="10" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="363.0" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="363.0">Query, report or send to a SIEM</tspan></text>
+<text class="l-ta" x="210.0" y="354.9" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="354.9">Query, report அல்லது</tspan><tspan x="210.0" y="371.1">SIEM-க்கு அனுப்பு</tspan></text>
+</svg>

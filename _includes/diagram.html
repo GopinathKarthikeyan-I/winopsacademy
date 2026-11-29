@@ -1,0 +1,6 @@
+{%- assign dgd = site.data.diagrams[include.name] -%}
+{%- capture dgf %}dg-{{ include.name }}.svg{% endcapture -%}
+<figure class="dg" id="diagram-{{ include.name }}">
+{% include {{ dgf }} %}
+<figcaption><span class="l-en">{{ dgd.en }}</span><span class="l-ta" lang="ta">{{ dgd.ta }}</span><button class="dg-lang" type="button" aria-label="Switch diagram language between English and Tamil">தமிழ்</button></figcaption>
+</figure>

@@ -1,0 +1,46 @@
+<svg class="dg-svg" viewBox="0 0 420 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-iis-request-flow" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-iis-request-flow">How IIS serves a request: HTTP.sys, site binding, application pool and worker process</title><defs><marker id="ah-iis-request-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="100" y="12" width="220" height="50" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="28.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="28.5">Browser</tspan></text>
+<text class="l-en" x="210.0" y="47.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="47.0">https://shop.contoso.com</tspan></text>
+<text class="l-ta" x="210.0" y="28.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="28.8">Browser</tspan></text>
+<text class="l-ta" x="210.0" y="46.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="46.6">https://shop.contoso.com</tspan></text>
+<path d="M210.0 64.0 L210.0 96.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-iis-request-flow)"/>
+<g class="lbl">
+<text class="l-en" x="222.0" y="80.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="80.0">HTTPS on port 443</tspan></text>
+<text class="l-ta" x="222.0" y="80.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="80.0">Port 443-ல் HTTPS</tspan></text>
+</g>
+<rect x="60" y="98" width="300" height="50" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="114.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="114.5">HTTP.sys</tspan></text>
+<text class="l-en" x="210.0" y="133.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="133.0">Kernel listener that queues requests</tspan></text>
+<text class="l-ta" x="210.0" y="114.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="114.8">HTTP.sys</tspan></text>
+<text class="l-ta" x="210.0" y="132.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="132.6">Requests-ஐ queue செய்யும் kernel listener</tspan></text>
+<path d="M210.0 150.0 L210.0 184.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-iis-request-flow)"/>
+<g class="lbl">
+<text class="l-en" x="222.0" y="167.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="167.0">Binding: IP + port + host name</tspan></text>
+<text class="l-ta" x="222.0" y="167.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="167.0">Binding: IP + port + host name</tspan></text>
+</g>
+<rect x="60" y="186" width="300" height="50" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="202.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="202.5">Site: shop</tspan></text>
+<text class="l-en" x="210.0" y="221.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="221.0">Bindings, physical path, settings</tspan></text>
+<text class="l-ta" x="210.0" y="202.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="202.8">Site: shop</tspan></text>
+<text class="l-ta" x="210.0" y="220.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="220.6">Bindings, physical path, settings</tspan></text>
+<path d="M210.0 238.0 L210.0 266.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-iis-request-flow)"/>
+<rect x="40" y="268" width="340" height="106" rx="14" fill="none" stroke="#8AA0B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="l-en" x="52.0" y="282.0" font-size="12.0" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="52.0" y="282.0">Application pool: ShopPool</tspan></text>
+<text class="l-ta" x="52.0" y="282.0" font-size="11.4" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="52.0" y="282.0">Application pool: ShopPool</tspan></text>
+<rect x="55" y="294" width="145" height="66" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="127.5" y="311.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="127.5" y="311.5">w3wp.exe</tspan></text>
+<text class="l-en" x="127.5" y="330.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="127.5" y="330.0">Worker process</tspan><tspan x="127.5" y="344.1">runs the app</tspan></text>
+<text class="l-ta" x="127.5" y="312.2" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="127.5" y="312.2">w3wp.exe</tspan></text>
+<text class="l-ta" x="127.5" y="329.9" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="127.5" y="329.9">App-ஐ இயக்கும்</tspan><tspan x="127.5" y="343.3">process</tspan></text>
+<rect x="220" y="294" width="145" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="292.5" y="318.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="292.5" y="318.5">Identity</tspan></text>
+<text class="l-en" x="292.5" y="337.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="292.5" y="337.0">ApplicationPoolIdentity</tspan></text>
+<text class="l-ta" x="292.5" y="318.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="292.5" y="318.8">Identity</tspan></text>
+<text class="l-ta" x="292.5" y="336.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="292.5" y="336.6">ApplicationPoolIdentity</tspan></text>
+<rect x="40" y="392" width="340" height="46" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="406.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="406.5">503 → pool stopped · 500 → app error</tspan></text>
+<text class="l-en" x="210.0" y="425.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="425.0">Check the logs in C:\inetpub\logs\LogFiles</tspan></text>
+<text class="l-ta" x="210.0" y="406.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="406.8">503 → pool நின்றது · 500 → app error</tspan></text>
+<text class="l-ta" x="210.0" y="424.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="424.6">Logs: C:\inetpub\logs\LogFiles</tspan></text>
+</svg>

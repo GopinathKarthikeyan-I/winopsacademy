@@ -1,0 +1,40 @@
+<svg class="dg-svg" viewBox="0 0 420 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-ps-remoting" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-ps-remoting">PowerShell remoting with Invoke-Command across many servers over WinRM</title><defs><marker id="ah-ps-remoting" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="95" y="12" width="230" height="56" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="31.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="31.5">Your admin PC</tspan></text>
+<text class="l-en" x="210.0" y="50.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="50.0">Invoke-Command -ComputerName …</tspan></text>
+<text class="l-ta" x="210.0" y="31.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="31.8">உங்கள் admin PC</tspan></text>
+<text class="l-ta" x="210.0" y="49.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="49.6">Invoke-Command -ComputerName …</tspan></text>
+<path d="M210.0 70.0 L75.0 146.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<path d="M210.0 70.0 L210.0 146.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<path d="M210.0 70.0 L345.0 146.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<g class="lbl">
+<text class="l-en" x="210.0" y="112.0" font-size="11.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="112.0">WinRM 5985/5986 · 32 at a time</tspan></text>
+<text class="l-ta" x="210.0" y="112.0" font-size="10.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="112.0">WinRM 5985/5986 · ஒரே நேரத்தில் 32</tspan></text>
+</g>
+<rect x="15" y="146" width="120" height="62" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="75.0" y="162.1" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="162.1">SRV01</tspan></text>
+<text class="l-en" x="75.0" y="180.0" font-size="11.0" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="180.0">Runs the</tspan><tspan x="75.0" y="193.4">script block</tspan></text>
+<text class="l-ta" x="75.0" y="162.3" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="162.3">SRV01</tspan></text>
+<text class="l-ta" x="75.0" y="179.7" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="75.0" y="179.7">Script block</tspan><tspan x="75.0" y="192.9">இயங்கும்</tspan></text>
+<path d="M75.0 210.0 L210.0 272.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<rect x="150" y="146" width="120" height="62" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="162.1" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="162.1">SRV02</tspan></text>
+<text class="l-en" x="210.0" y="180.0" font-size="11.0" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="180.0">Runs the</tspan><tspan x="210.0" y="193.4">script block</tspan></text>
+<text class="l-ta" x="210.0" y="162.3" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="162.3">SRV02</tspan></text>
+<text class="l-ta" x="210.0" y="179.7" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="179.7">Script block</tspan><tspan x="210.0" y="192.9">இயங்கும்</tspan></text>
+<path d="M210.0 210.0 L210.0 272.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<rect x="285" y="146" width="120" height="62" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="345.0" y="162.1" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="162.1">SRV03</tspan></text>
+<text class="l-en" x="345.0" y="180.0" font-size="11.0" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="180.0">Runs the</tspan><tspan x="345.0" y="193.4">script block</tspan></text>
+<text class="l-ta" x="345.0" y="162.3" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="162.3">SRV03</tspan></text>
+<text class="l-ta" x="345.0" y="179.7" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="345.0" y="179.7">Script block</tspan><tspan x="345.0" y="192.9">இயங்கும்</tspan></text>
+<path d="M345.0 210.0 L210.0 272.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ps-remoting)"/>
+<rect x="60" y="274" width="300" height="54" rx="10" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="292.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="292.5">Objects come back</tspan></text>
+<text class="l-en" x="210.0" y="311.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="311.0">Each tagged with PSComputerName</tspan></text>
+<text class="l-ta" x="210.0" y="292.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="292.8">Objects திரும்ப வரும்</tspan></text>
+<text class="l-ta" x="210.0" y="310.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="310.6">ஒவ்வொன்றிலும் PSComputerName</tspan></text>
+<rect x="30" y="346" width="360" height="54" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="365.4" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="365.4">Double hop: SRV01 can’t pass</tspan><tspan x="210.0" y="380.6">your credentials on to a file share</tspan></text>
+<text class="l-ta" x="210.0" y="365.8" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="365.8">Double hop: உங்கள் credentials-ஐ SRV01</tspan><tspan x="210.0" y="380.2">file share-க்கு அனுப்ப முடியாது</tspan></text>
+</svg>

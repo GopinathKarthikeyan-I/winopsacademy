@@ -1,0 +1,53 @@
+<svg class="dg-svg" viewBox="0 0 420 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-patch-cycle" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-patch-cycle">Monthly Windows Server patching cycle</title><defs><marker id="ah-patch-cycle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<path d="M256.5 97.0 L283.0 118.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<path d="M329.5 192.0 L329.5 308.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<path d="M283.0 382.0 L256.5 403.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<path d="M163.5 403.0 L137.0 382.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<path d="M90.5 308.0 L90.5 192.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<path d="M137.0 118.0 L163.5 97.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-patch-cycle)"/>
+<rect x="144.0" y="27.0" width="132" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="44.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="44.0">Updates</tspan><tspan x="210.0" y="59.8">released</tspan></text>
+<text class="l-en" x="210.0" y="77.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="77.4">Patch Tuesday</tspan></text>
+<text class="l-ta" x="210.0" y="44.4" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="44.4">Updates</tspan><tspan x="210.0" y="59.4">வெளியீடு</tspan></text>
+<text class="l-ta" x="210.0" y="76.6" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="76.6">Patch Tuesday</tspan></text>
+<circle cx="144.0" cy="27.0" r="11" fill="#E8B64C"/>
+<text x="144.0" y="27.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">1</text>
+<rect x="263.51150572225254" y="122.0" width="132" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="329.5" y="146.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="146.9">Test</tspan></text>
+<text class="l-en" x="329.5" y="164.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="164.4">Lab and pilot servers</tspan></text>
+<text class="l-ta" x="329.5" y="146.9" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="146.9">Test</tspan></text>
+<text class="l-ta" x="329.5" y="164.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="164.0">Lab, pilot servers</tspan></text>
+<circle cx="263.51150572225254" cy="122.0" r="11" fill="#E8B64C"/>
+<text x="263.51150572225254" y="122.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">2</text>
+<rect x="263.51150572225254" y="312.0" width="132" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="329.5" y="336.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="336.9">Pre-checks</tspan></text>
+<text class="l-en" x="329.5" y="354.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="354.4">Backup, disk, services</tspan></text>
+<text class="l-ta" x="329.5" y="336.9" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="336.9">Pre-checks</tspan></text>
+<text class="l-ta" x="329.5" y="354.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="329.5" y="354.0">Backup, disk, services</tspan></text>
+<circle cx="263.51150572225254" cy="312.0" r="11" fill="#E8B64C"/>
+<text x="263.51150572225254" y="312.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">3</text>
+<rect x="144.0" y="407.0" width="132" height="66" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="431.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="431.9">Install in waves</tspan></text>
+<text class="l-en" x="210.0" y="449.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="449.4">Low risk first</tspan></text>
+<text class="l-ta" x="210.0" y="417.8" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="417.8">Waves-ஆக</tspan><tspan x="210.0" y="432.9">install</tspan></text>
+<text class="l-ta" x="210.0" y="450.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="450.0">குறைந்த</tspan><tspan x="210.0" y="463.2">risk முதலில்</tspan></text>
+<circle cx="144.0" cy="407.0" r="11" fill="#E8B64C"/>
+<text x="144.0" y="407.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">4</text>
+<rect x="24.488494277747463" y="312.0" width="132" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="90.5" y="336.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="336.9">Reboot &amp; verify</tspan></text>
+<text class="l-en" x="90.5" y="354.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="354.4">Services, apps, logs</tspan></text>
+<text class="l-ta" x="90.5" y="336.9" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="336.9">Reboot &amp; verify</tspan></text>
+<text class="l-ta" x="90.5" y="354.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="354.0">Services, apps, logs</tspan></text>
+<circle cx="24.488494277747463" cy="312.0" r="11" fill="#E8B64C"/>
+<text x="24.488494277747463" y="312.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">5</text>
+<rect x="24.488494277747478" y="122.0" width="132" height="66" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="90.5" y="146.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="146.9">Report</tspan></text>
+<text class="l-en" x="90.5" y="164.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="164.4">Fix failures, record</tspan></text>
+<text class="l-ta" x="90.5" y="146.9" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="146.9">Report</tspan></text>
+<text class="l-ta" x="90.5" y="164.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="90.5" y="164.0">Failures சரிசெய்</tspan></text>
+<circle cx="24.488494277747478" cy="122.0" r="11" fill="#E8B64C"/>
+<text x="24.488494277747478" y="122.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">6</text>
+<circle cx="210" cy="250" r="52" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="242.1" font-size="13.0" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="242.1">Every</tspan><tspan x="210.0" y="257.9">month</tspan></text>
+<text class="l-ta" x="210.0" y="242.5" font-size="12.3" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="242.5">ஒவ்வொரு</tspan><tspan x="210.0" y="257.5">மாதமும்</tspan></text>
+</svg>

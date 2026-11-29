@@ -1,0 +1,59 @@
+<svg class="dg-svg" viewBox="0 0 420 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-kerberos-logon" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-kerberos-logon">Domain logon with Kerberos: TGT, service ticket and access to a file server</title><defs><marker id="ah-kerberos-logon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="8" y="12" width="124" height="44" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="70.0" y="34.0" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="70.0" y="34.0">User PC</tspan></text>
+<text class="l-ta" x="70.0" y="34.0" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="70.0" y="34.0">User PC</tspan></text>
+<path d="M70 58 V408" stroke="#B9C9DB" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="148" y="12" width="124" height="44" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="34.0" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="34.0">DC (KDC)</tspan></text>
+<text class="l-ta" x="210.0" y="34.0" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="34.0">DC (KDC)</tspan></text>
+<path d="M210 58 V408" stroke="#B9C9DB" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="288" y="12" width="124" height="44" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="350.0" y="34.0" font-size="13.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="350.0" y="34.0">FS01</tspan></text>
+<text class="l-ta" x="350.0" y="34.0" font-size="12.8" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="350.0" y="34.0">FS01</tspan></text>
+<path d="M350 58 V408" stroke="#B9C9DB" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M72.0 104.0 L208.0 104.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="140.0" y="81.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="81.0">AS-REQ: user name +</tspan><tspan x="140.0" y="95.0">timestamp (password key)</tspan></text>
+<text class="l-ta" x="140.0" y="81.3" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="81.3">AS-REQ: user name +</tspan><tspan x="140.0" y="94.7">timestamp (password key)</tspan></text>
+</g>
+<circle cx="48" cy="104" r="11" fill="#E8B64C"/>
+<text x="48" y="104" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">1</text>
+<path d="M208.0 156.0 L72.0 156.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="140.0" y="140.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="140.0">AS-REP: TGT</tspan></text>
+<text class="l-ta" x="140.0" y="140.0" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="140.0">AS-REP: TGT</tspan></text>
+</g>
+<circle cx="48" cy="156" r="11" fill="#E8B64C"/>
+<text x="48" y="156" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">2</text>
+<path d="M72.0 208.0 L208.0 208.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="140.0" y="185.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="185.0">TGS-REQ: TGT +</tspan><tspan x="140.0" y="199.0">“I need cifs/FS01”</tspan></text>
+<text class="l-ta" x="140.0" y="185.3" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="185.3">TGS-REQ: TGT +</tspan><tspan x="140.0" y="198.7">“cifs/FS01 வேண்டும்”</tspan></text>
+</g>
+<circle cx="48" cy="208" r="11" fill="#E8B64C"/>
+<text x="48" y="208" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">3</text>
+<path d="M208.0 260.0 L72.0 260.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="140.0" y="244.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="244.0">TGS-REP: service ticket</tspan></text>
+<text class="l-ta" x="140.0" y="244.0" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="140.0" y="244.0">TGS-REP: service ticket</tspan></text>
+</g>
+<circle cx="48" cy="260" r="11" fill="#E8B64C"/>
+<text x="48" y="260" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">4</text>
+<path d="M72.0 312.0 L348.0 312.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="210.0" y="296.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="296.0">AP-REQ: service ticket</tspan></text>
+<text class="l-ta" x="210.0" y="296.0" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="296.0">AP-REQ: service ticket</tspan></text>
+</g>
+<circle cx="48" cy="312" r="11" fill="#E8B64C"/>
+<text x="48" y="312" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">5</text>
+<path d="M348.0 364.0 L72.0 364.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-kerberos-logon)"/>
+<g class="lbl">
+<text class="l-en" x="210.0" y="348.0" font-size="11.5" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="348.0">Access granted (token with group SIDs)</tspan></text>
+<text class="l-ta" x="210.0" y="348.0" font-size="10.9" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="210.0" y="348.0">Access கிடைத்தது (group SIDs உடன் token)</tspan></text>
+</g>
+<circle cx="48" cy="364" r="11" fill="#E8B64C"/>
+<text x="48" y="364" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">6</text>
+<rect x="20" y="418" width="380" height="42" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="431.4" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="431.4">Clocks must be within 5 minutes,</tspan><tspan x="210.0" y="446.6">and DNS must find the DC</tspan></text>
+<text class="l-ta" x="210.0" y="431.8" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="431.8">Clock 5 நிமிடத்துக்குள், DNS</tspan><tspan x="210.0" y="446.2">DC-ஐ கண்டுபிடிக்க வேண்டும்</tspan></text>
+</svg>
