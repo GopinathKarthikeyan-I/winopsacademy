@@ -1,6 +1,6 @@
 ---
 title: "Docker Basics for Windows Admins: Images, Containers and Volumes"
-description: "Containers explained in admin terms: how they differ from VMs, the commands to run, inspect and remove them, volumes for data, ports, and building your first image from a Dockerfile."
+description: "Docker for Windows admins: containers vs VMs, commands to run and inspect containers, volumes, ports, and building your first image from a Dockerfile."
 category: cicd-devops
 level: Intermediate
 order: 4

@@ -1,6 +1,6 @@
 ---
 title: "Designing Alerts and Dashboards People Trust (and Reducing Alert Noise)"
-description: "How to design alerts that fire only when someone must act, route them to the right people, write runbooks, and build dashboards that answer 'is it healthy?' in five seconds."
+description: "Design alerts that fire only when someone must act, route them well, write runbooks, and build dashboards that show service health at a glance."
 category: monitoring
 level: Advanced
 order: 5

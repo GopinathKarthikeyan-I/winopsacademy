@@ -1,6 +1,6 @@
 ---
 title: "Git Branching and Merge Conflicts: Fix Them Without Panic"
-description: "How branches really work, when to merge or rebase, and a calm step-by-step way to resolve merge conflicts in your automation repo – plus how to stash and recover lost work."
+description: "Git branching explained: when to merge or rebase, a calm step-by-step way to resolve merge conflicts, and how to stash and recover lost work."
 category: git
 level: Intermediate
 order: 20

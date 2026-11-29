@@ -1,6 +1,6 @@
 ---
 title: "How to Answer Technical Interview Questions (Windows, DevOps and SRE)"
-description: "A simple method for technical interviews: structure answers, think aloud on troubleshooting questions, use STAR for experience questions, and talk about past work without sharing confidential details."
+description: "How to answer technical interview questions: structure your answers, think aloud on troubleshooting, use STAR, and discuss past work without sharing secrets."
 category: interview-prep
 level: Beginner
 order: 1

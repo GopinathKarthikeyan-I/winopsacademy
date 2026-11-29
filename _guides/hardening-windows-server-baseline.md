@@ -1,6 +1,6 @@
 ---
 title: "Hardening Windows Server: A Practical Security Baseline"
-description: "The hardening steps that give the most protection for the least effort on Windows Server: accounts, patching, SMB, RDP, firewall, logging and security baselines – with checks you can script."
+description: "Windows Server hardening checklist: accounts, patching, SMB, RDP, firewall, logging and security baselines, with PowerShell checks you can script."
 category: windows-server
 level: Advanced
 order: 21

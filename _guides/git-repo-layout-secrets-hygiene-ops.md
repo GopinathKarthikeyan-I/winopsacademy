@@ -1,6 +1,6 @@
 ---
 title: "Repo Layout and Secrets Hygiene for Ops Automation"
-description: "Structure an automation repository for scripts, Jenkins and Ansible so it scales across teams – and keep passwords, keys and real infrastructure details out of Git for good."
+description: "Structure an automation repo for scripts, Jenkins and Ansible so it scales across teams, and keep passwords, keys and real server details out of Git."
 category: git
 level: Advanced
 order: 30

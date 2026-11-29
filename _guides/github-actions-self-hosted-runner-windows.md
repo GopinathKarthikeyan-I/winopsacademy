@@ -1,6 +1,6 @@
 ---
 title: "GitHub Actions Self-Hosted Runners for Windows Automation"
-description: "Run GitHub Actions jobs inside your own network to manage Windows servers: install a runner as a service, use labels, environments with approvals, and secure it properly."
+description: "Set up a GitHub Actions self-hosted runner on Windows: install it as a service, use labels and approval environments, and secure it properly."
 category: cicd-devops
 level: Intermediate
 order: 3

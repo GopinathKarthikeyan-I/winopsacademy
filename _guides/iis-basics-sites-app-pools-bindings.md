@@ -1,6 +1,6 @@
 ---
 title: "IIS Basics: Sites, Application Pools, Bindings and Logs"
-description: "Understand how IIS serves websites, create a site and app pool, add an HTTPS binding, read IIS logs, and fix the common 503 and 500 errors – with GUI and PowerShell steps."
+description: "IIS basics: create a website and app pool, add an HTTPS binding, read IIS logs, and fix common 503 and 500 errors, with GUI and PowerShell steps."
 category: windows-server
 level: Intermediate
 order: 6

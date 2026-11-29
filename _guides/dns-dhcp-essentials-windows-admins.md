@@ -1,6 +1,6 @@
 ---
 title: "DNS and DHCP Essentials for Windows Admins"
-description: "How DNS name resolution and DHCP addressing work on a Windows network, the records you'll use every week, and the commands that find most 'can't connect' problems in minutes."
+description: "How DNS and DHCP work on a Windows network, the records you use every week, and the commands that solve most 'can't connect' problems fast."
 category: windows-server
 level: Intermediate
 order: 4
