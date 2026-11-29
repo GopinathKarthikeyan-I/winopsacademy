@@ -1,0 +1,68 @@
+---
+layout: base
+---
+{% assign cat = site.data.categories | where: "slug", page.category | first %}
+{% assign practice = page.practice | default: cat.practice %}
+<header class="pagehead"><div class="wrap"><div style="max-width:760px">
+  <p class="crumbs"><a href="{{ '/learn/' | relative_url }}">Learn</a> › {% if cat %}<a href="{{ '/learn/' | append: cat.slug | append: '/' | relative_url }}">{{ cat.name }}</a>{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  <p class="meta" style="margin-top:14px">
+    {% if page.level %}<span class="pill">{{ page.level }}</span>{% endif %}
+    {% if page.read_time %}<span class="pill">{{ page.read_time }} min read</span>{% endif %}
+    {% if page.path %}{% assign lp = site.data.paths | where: "id", page.path | first %}<span class="pill">Part {{ page.part }} of {{ lp.parts }}</span>{% endif %}
+    <br>By Gopinath Karthikeyan{% if page.last_modified_at %} · Updated {{ page.last_modified_at | date: "%d %b %Y" }}{% elsif page.date %} · {{ page.date | date: "%d %b %Y" }}{% endif %}
+  </p>
+</div></div></header>
+
+<div class="wrap guide-layout">
+  <div>
+    <article class="body" id="article">
+      {{ content }}
+
+      {% if practice != "" and practice %}
+      <div class="callout">
+        <h3>Practise this topic</h3>
+        <p style="margin:0 0 12px;font-size:15.5px">Test yourself with free questions on this topic – instant answers and explanations.</p>
+        <a class="btn" href="{{ '/academy/' | relative_url }}#practice/{{ practice }}">Start practice questions</a>
+      </div>
+      {% endif %}
+
+      {% if page.tags %}<p>{% for t in page.tags %}<span class="pill">{{ t }}</span>{% endfor %}</p>{% endif %}
+
+      <div class="author">
+        <img src="{{ '/assets/founder.jpg' | relative_url }}" alt="Gopinath Karthikeyan" width="64" height="64" loading="lazy">
+        <p><strong>Gopinath Karthikeyan</strong> – Windows Site Reliability Engineer with about 12 years in enterprise Windows Server infrastructure, and founder of WinOps Academy. <a href="https://www.youtube.com/@winopsacademy">YouTube</a> · <a href="https://www.linkedin.com/in/gopinath-karthikeyan-sre">LinkedIn</a></p>
+      </div>
+    </article>
+
+    {% if page.path %}
+    {% assign lp = site.data.paths | where: "id", page.path | first %}
+    {% assign parts = site.guides | where: "path", page.path | sort: "part" %}
+    {% assign prevp = page.part | minus: 1 %}{% assign nextp = page.part | plus: 1 %}
+    <nav class="series" aria-label="{{ lp.title }}">
+      {% assign pv = parts | where: "part", prevp | first %}{% assign nx = parts | where: "part", nextp | first %}
+      {% if pv %}<a href="{{ pv.url | relative_url }}"><span class="meta">← Part {{ prevp }}</span><br><strong>{{ pv.title }}</strong></a>{% else %}<span></span>{% endif %}
+      {% if nx %}<a class="r" href="{{ nx.url | relative_url }}"><span class="meta">Part {{ nextp }} →</span><br><strong>{{ nx.title }}</strong></a>{% elsif page.part < lp.parts %}<span class="r">Part {{ nextp }} – coming soon</span>{% else %}<span></span>{% endif %}
+    </nav>
+    {% else %}
+    {% assign related = site.guides | where: "category", page.category %}
+    {% if related.size > 1 %}
+    <section style="margin-top:26px"><h2 style="font-size:20px">More in {{ cat.name }}</h2><div class="cards">
+      {% for g in related limit:4 %}{% if g.url != page.url %}<a class="card" href="{{ g.url | relative_url }}"><span class="pill lv-{{ g.level }}">{{ g.level }}</span><h3>{{ g.title }}</h3></a>{% endif %}{% endfor %}
+    </div></section>
+    {% endif %}
+    {% endif %}
+  </div>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ol id="toc"></ol></aside>
+</div>
+<script>
+(function(){
+  var art=document.getElementById('article'),toc=document.getElementById('toc');
+  art.querySelectorAll('h2[id]').forEach(function(h){var li=document.createElement('li');var a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);toc.appendChild(li)});
+  art.querySelectorAll('pre').forEach(function(pre){var b=document.createElement('button');b.className='copy';b.type='button';b.textContent='Copy';
+    b.onclick=function(){var t=pre.querySelector('code')?pre.querySelector('code').innerText:pre.innerText;
+      (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select & copy'});
+      setTimeout(function(){b.textContent='Copy'},1800)};pre.appendChild(b)});
+})();
+</script>

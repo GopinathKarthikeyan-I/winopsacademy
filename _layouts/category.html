@@ -1,0 +1,24 @@
+---
+layout: base
+---
+{% assign cat = site.data.categories | where: "slug", page.category | first %}
+{% assign gs = site.guides | where: "category", cat.slug %}
+<header class="pagehead"><div class="wrap">
+  <p class="crumbs"><a href="{{ '/learn/' | relative_url }}">Learn</a> › {{ cat.name }}</p>
+  <h1>{{ cat.icon }} {{ cat.name }}</h1>
+  <p class="lead">{{ cat.desc }}</p>
+</div></header>
+<section class="block"><div class="wrap">
+  {% assign levels = "Beginner,Intermediate,Advanced" | split: "," %}
+  {% for lv in levels %}
+    {% assign lg = gs | where: "level", lv | sort: "order" %}
+    {% if lg.size > 0 %}
+    <h2 style="font-size:20px;margin-top:10px">{{ lv }}</h2>
+    <div class="cards" style="margin-bottom:26px">
+      {% for g in lg %}<a class="card" href="{{ g.url | relative_url }}"><span class="pill lv-{{ g.level }}">{{ g.level }}</span>{% if g.read_time %}<span class="pill">{{ g.read_time }} min</span>{% endif %}<h3>{{ g.title }}</h3><p>{{ g.description | truncate: 140 }}</p></a>{% endfor %}
+    </div>
+    {% endif %}
+  {% endfor %}
+  {% if gs.size == 0 %}<p class="empty">Guides for this category are being written. Meanwhile, practise the topic in the app.</p>{% endif %}
+  {% if cat.practice != "" %}<p style="margin-top:20px"><a class="btn" href="{{ '/academy/' | relative_url }}#practice/{{ cat.practice }}">Practise {{ cat.name }} questions</a></p>{% endif %}
+</div></section>
