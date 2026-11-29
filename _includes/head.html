@@ -1,0 +1,10 @@
+{% if site.preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1A2E">
+{% seo %}
+{% if page.keywords or page.tags %}<meta name="keywords" content="{% if page.keywords %}{{ page.keywords | join: ', ' }}{% endif %}{% if page.keywords and page.tags %}, {% endif %}{% if page.tags %}{{ page.tags | join: ', ' | downcase }}{% endif %}">{% endif %}
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
