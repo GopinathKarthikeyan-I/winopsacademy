@@ -3,7 +3,7 @@ title: "Git for Windows Admins: Set Up Your First Automation Repo"
 description: "Install Git on Windows, create a clean repository for your PowerShell scripts, Jenkinsfiles and Ansible playbooks, push it to GitHub and learn the branch and pull request routine – step by step, no developer background needed."
 category: git
 level: Beginner
-path: git-jenkins-ansible
+series: git-jenkins-ansible
 part: 1
 order: 10
 read_time: 12
