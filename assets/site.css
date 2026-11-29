@@ -63,8 +63,8 @@ a.card:hover{border-color:#E8B64C;transform:translateY(-2px)}
 .callout{background:#eef6ff;border:1px solid #c9ddf5;border-radius:12px;padding:16px 18px;margin:26px 0}
 .callout h3{margin:0 0 6px;font-size:17px}
 .series{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.series a,.series span{display:block;background:#fff;border:1px solid #d8dee6;border-radius:12px;padding:14px;text-decoration:none;color:inherit;font-size:15px}
-.series .r{text-align:right}.series span{color:#7d90a5}
+.series>a,.series>span{display:block;background:#fff;border:1px solid #d8dee6;border-radius:12px;padding:14px;text-decoration:none;color:inherit;font-size:15px}
+.series .r{text-align:right}.series>span{color:#7d90a5}
 .author{display:flex;gap:16px;align-items:center;margin-top:26px;padding:16px;border:1px solid #d8dee6;border-radius:12px;background:#fbfcfd}
 .author img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #E8B64C}
 .author p{margin:0;font-size:15px}
