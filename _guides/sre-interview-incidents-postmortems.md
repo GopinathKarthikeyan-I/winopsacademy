@@ -1,6 +1,6 @@
 ---
 title: "SRE Interview Questions: Incidents, SLOs, Toil and Postmortems"
-description: "Prepare for Site Reliability Engineering interviews: incident command, SLOs and error budgets, reducing toil, blameless postmortems and on-call – with model answers and a sample incident walkthrough."
+description: "SRE interview questions with model answers: incident command, SLOs and error budgets, toil, blameless postmortems, on-call and a sample incident."
 category: interview-prep
 level: Advanced
 order: 5

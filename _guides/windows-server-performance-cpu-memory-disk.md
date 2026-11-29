@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Performance Troubleshooting: CPU, Memory and Disk"
-description: "A structured way to find out why a Windows server is slow: which counters to check, what 'normal' looks like, and how to capture evidence with Get-Counter and Performance Monitor."
+description: "Troubleshoot a slow Windows server: which CPU, memory and disk counters to check, what normal looks like, and capturing data with Get-Counter."
 category: windows-server
 level: Advanced
 order: 20

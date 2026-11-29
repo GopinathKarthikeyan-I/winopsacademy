@@ -1,6 +1,6 @@
 ---
 title: "What CI/CD Means for Operations Teams (Not Just Developers)"
-description: "Continuous integration and delivery explained for Windows and infrastructure teams: what a pipeline does, why it reduces risk, and how scripts, configs and infrastructure all fit in."
+description: "CI/CD explained for Windows and infrastructure teams: what a pipeline does, why it reduces risk, and how scripts, configs and infrastructure fit in."
 category: cicd-devops
 level: Beginner
 order: 1

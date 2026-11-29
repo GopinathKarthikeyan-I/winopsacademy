@@ -1,6 +1,6 @@
 ---
 title: "SLOs, SLIs and Error Budgets Explained with Real Numbers"
-description: "The SRE way to define 'reliable enough': choose SLIs, set SLOs, calculate error budgets and burn rates, and use them to decide between new work and stability work."
+description: "SLIs, SLOs and error budgets explained: choose SLIs, set SLOs, calculate error budgets and burn rates, and balance new features with stability."
 category: monitoring
 level: Advanced
 order: 6

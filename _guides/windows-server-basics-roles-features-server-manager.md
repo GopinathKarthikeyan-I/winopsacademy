@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Basics: Editions, Server Core, Roles and Features"
-description: "Start here if you're new to Windows Server: what the editions mean, Server Core vs Desktop Experience, and how to add roles and features with Server Manager and PowerShell."
+description: "Windows Server for beginners: editions, Server Core vs Desktop Experience, and adding roles and features with Server Manager and PowerShell."
 category: windows-server
 level: Beginner
 order: 1

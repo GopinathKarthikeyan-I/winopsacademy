@@ -1,6 +1,6 @@
 ---
 title: "Prometheus and Grafana for Windows Servers with windows_exporter"
-description: "Build an open-source metrics stack for Windows in a lab: install windows_exporter, scrape it with Prometheus, write PromQL for CPU, memory and disk, alert on low disk, and graph it in Grafana."
+description: "Monitor Windows servers with Prometheus and Grafana: install windows_exporter, write PromQL for CPU, memory and disk, and alert on low disk space."
 category: monitoring
 level: Intermediate
 order: 4

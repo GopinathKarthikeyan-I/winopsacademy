@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Interview Questions: 12 Real-World Scenarios with Model Answers"
-description: "Scenario-based Windows Server interview questions – AD, DNS, GPO, IIS, patching, performance and RDP – with structured model answers that show how an experienced admin thinks."
+description: "Scenario-based Windows Server interview questions on AD, DNS, GPO, IIS, patching and RDP, with model answers showing how an experienced admin thinks."
 category: interview-prep
 level: Intermediate
 order: 2

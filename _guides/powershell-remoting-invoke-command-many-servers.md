@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Remoting: Run Commands on Many Servers with Invoke-Command"
-description: "Use PowerShell remoting to check or change many Windows servers at once: enable WinRM, Enter-PSSession, Invoke-Command, passing variables, sessions, throttling and safe credential use."
+description: "PowerShell remoting: enable WinRM, use Enter-PSSession and Invoke-Command on many servers, pass variables, throttle jobs and handle credentials."
 category: powershell
 level: Intermediate
 order: 6
