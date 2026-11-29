@@ -12,6 +12,8 @@ keywords: [ansible inventory yaml groups, ansible group_vars windows, ansible va
 
 In [Part 3](/learn/ansible-windows-servers-from-jenkins/) one server lived in one file. Real estates have hundreds of servers in many roles and environments. A well-organised inventory makes the difference between "run this on the web servers in lab" being one command – or an afternoon of editing.
 
+{% include diagram.html name="ansible-architecture" %}
+
 ## Groups and child groups
 
 `inventories/lab/hosts.yml`:

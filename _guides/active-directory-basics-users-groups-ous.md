@@ -30,6 +30,8 @@ Active Directory (AD) is the phone book and the gatekeeper of a Windows network.
 - An **OU** decides *where an object lives* – and therefore which Group Policies apply and who can manage it.
 - A **group** decides *what its members can access*. One user is in one OU, but can be in many groups.
 
+{% include diagram.html name="ad-structure" %}
+
 ## Group types and scopes
 
 - **Security groups** give permissions. **Distribution groups** are only for email lists.

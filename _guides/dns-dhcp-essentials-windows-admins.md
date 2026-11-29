@@ -22,6 +22,8 @@ DNS turns names (`app01.contoso.local`) into IP addresses (`10.0.0.25`). When a 
 
 In an Active Directory network, domain controllers usually run DNS, and AD itself uses special DNS records to let computers find domain controllers. Broken DNS means broken logons.
 
+{% include diagram.html name="dns-resolution" %}
+
 ## Records you'll use every week
 
 | Record | Example | Purpose |
@@ -91,6 +93,8 @@ Get-DhcpServerv4Scope
 Get-DhcpServerv4Lease -ScopeId 10.0.1.0 | Select-Object IPAddress, HostName, AddressState
 Get-DhcpServerv4ScopeStatistics      # how full is each scope?
 ```
+
+{% include diagram.html name="dhcp-dora" %}
 
 ## A 5-minute "can't connect" routine
 

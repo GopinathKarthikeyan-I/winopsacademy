@@ -21,6 +21,8 @@ Checking event logs server by server works for one incident. To spot patterns â€
 
 From the collector, a SIEM or log platform can ship everything onward â€“ or you can query it directly with PowerShell.
 
+{% include diagram.html name="wef" %}
+
 ## 1. Prepare the collector
 
 On a dedicated Windows Server (the collector):

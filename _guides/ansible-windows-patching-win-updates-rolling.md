@@ -86,6 +86,8 @@ Patching by hand doesn't scale past a few dozen servers, and it's exactly the ki
 - **`check_mode: false`** on the read-only checks lets `--check` run them for real, so a dry run shows accurate results.
 - **`reboot: true`** – `win_updates` reboots as needed and continues until the updates are installed, up to `reboot_timeout`.
 
+{% include diagram.html name="ansible-rolling" %}
+
 ## Plan waves in the inventory
 
 {% raw %}

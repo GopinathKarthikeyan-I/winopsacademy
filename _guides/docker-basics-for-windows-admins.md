@@ -26,6 +26,8 @@ Containers package an application with everything it needs to run – so it beha
 
 Linux containers need a Linux kernel; Windows containers run Windows apps on Windows Server. They aren't interchangeable.
 
+{% include diagram.html name="container-vs-vm" %}
+
 ## Images and containers
 
 - An **image** is a read-only template (like a VM template): `nginx:1.27`, `prom/prometheus`.
