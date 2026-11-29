@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Pipeline and Objects: Filter, Sort, Select and Export"
-description: "Learn why PowerShell passes objects, not text, and use Where-Object, Sort-Object, Select-Object, Group-Object and Export-Csv to turn raw output into useful reports."
+description: "The PowerShell pipeline explained: filter, sort, select and group objects with Where-Object, Sort-Object and Select-Object, then export to CSV."
 category: powershell
 level: Beginner
 order: 2

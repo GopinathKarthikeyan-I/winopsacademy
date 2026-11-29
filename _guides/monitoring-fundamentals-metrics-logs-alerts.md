@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Fundamentals: Metrics, Logs, Traces and Alerts"
-description: "What monitoring is for, the difference between metrics, logs and traces, the 'golden signals' to watch, and how good alerting works – the foundation for any monitoring tool."
+description: "Monitoring basics: metrics vs logs vs traces, the four golden signals, and how good alerting works. The foundation for any monitoring tool."
 category: monitoring
 level: Beginner
 order: 1

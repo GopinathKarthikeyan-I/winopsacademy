@@ -1,6 +1,6 @@
 ---
 title: "PowerShell and Automation Interview Questions with Model Answers"
-description: "Common PowerShell, scripting and automation interview questions – objects and pipeline, remoting, error handling, credentials, idempotency and safe changes – with concise model answers."
+description: "PowerShell and automation interview questions with model answers: pipeline, remoting, error handling, credentials, idempotency and safe changes."
 category: interview-prep
 level: Intermediate
 order: 3

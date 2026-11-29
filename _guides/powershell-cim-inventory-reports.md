@@ -1,6 +1,6 @@
 ---
 title: "Server Inventory Reports with PowerShell CIM"
-description: "Build an inventory report of OS, hardware, disks, network and installed software across many Windows servers with Get-CimInstance and CIM sessions – exported to CSV and HTML."
+description: "Build a server inventory report with Get-CimInstance: OS, hardware, disks, network and software across many Windows servers, exported to CSV and HTML."
 category: powershell
 level: Advanced
 order: 7

@@ -1,6 +1,6 @@
 ---
 title: "Plan a VMware to Cloud Migration for Windows Servers"
-description: "A practical migration plan for Windows servers moving from VMware to Azure or AWS: discovery, dependency mapping, choosing rehost vs rebuild, waves, testing, cutover and rollback."
+description: "Plan a VMware to Azure or AWS migration for Windows servers: discovery, dependency mapping, rehost vs rebuild, waves, testing, cutover and rollback."
 category: cloud
 level: Advanced
 order: 6

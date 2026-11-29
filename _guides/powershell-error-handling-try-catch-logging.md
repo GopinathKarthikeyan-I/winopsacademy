@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Error Handling: try/catch, ErrorAction and Logging"
-description: "Make scripts that fail safely: terminating vs non-terminating errors, try/catch/finally, -ErrorAction Stop, useful error messages, and simple logging you can hand to an auditor."
+description: "PowerShell error handling: terminating vs non-terminating errors, try/catch/finally, -ErrorAction Stop, clear error messages and simple logging."
 category: powershell
 level: Intermediate
 order: 5

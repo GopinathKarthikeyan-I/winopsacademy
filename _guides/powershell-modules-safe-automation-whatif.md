@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Modules and Safe Automation: SupportsShouldProcess, WhatIf and Testing"
-description: "Package your functions as a module, add -WhatIf and -Confirm to anything that changes servers, and test scripts with PSScriptAnalyzer and Pester before they touch production."
+description: "Package PowerShell functions as a module, add -WhatIf and -Confirm, and test scripts with PSScriptAnalyzer and Pester before production."
 category: powershell
 level: Advanced
 order: 8

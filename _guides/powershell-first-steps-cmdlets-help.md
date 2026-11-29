@@ -1,6 +1,6 @@
 ---
 title: "PowerShell First Steps: Cmdlets, Get-Help and Get-Command"
-description: "Your first hour with PowerShell: how commands are named, how to find the one you need, how to read help, and the safety habits every Windows admin should start with."
+description: "PowerShell for beginners: how commands are named, how to find the right one with Get-Command, how to read Get-Help, and safe habits to start with."
 category: powershell
 level: Beginner
 order: 1

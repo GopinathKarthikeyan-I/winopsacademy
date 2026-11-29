@@ -1,6 +1,6 @@
 ---
 title: "Monitor Windows Servers with Built-in Tools: PerfMon, Event Logs and Scheduled Checks"
-description: "Before buying a monitoring tool, use what Windows already has: performance counter alerts, event-triggered tasks, and a scheduled PowerShell health check that emails or logs problems."
+description: "Monitor Windows Server with built-in tools: performance counter alerts, event-triggered tasks, and a scheduled PowerShell health check."
 category: monitoring
 level: Beginner
 order: 2

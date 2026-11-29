@@ -1,6 +1,6 @@
 ---
 title: "Patching Windows Server Safely: Plan, Install, Verify"
-description: "A practical patching routine for Windows Server: how monthly updates work, pre-checks, installing with Windows Update, WSUS or PowerShell, handling reboots and verifying afterwards."
+description: "A safe Windows Server patching routine: how monthly updates work, pre-checks, installing via Windows Update, WSUS or PowerShell, reboots and checks."
 category: windows-server
 level: Intermediate
 order: 7
