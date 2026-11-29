@@ -1,6 +1,6 @@
 ---
 title: "Launch a Windows Server EC2 Instance in AWS"
-description: "Create a Windows Server instance on AWS EC2: AMI, instance type, key pair, security group, Systems Manager access instead of open RDP, retrieving the admin password, and cleanup."
+description: "Launch a Windows Server EC2 instance on AWS step by step: AMI, instance type, key pair, security group, Systems Manager access, admin password and cleanup."
 category: cloud
 level: Beginner
 order: 3

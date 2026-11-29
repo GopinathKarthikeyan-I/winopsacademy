@@ -1,6 +1,6 @@
 ---
 title: "Cloud Networking for Windows Admins: VNets, VPCs, Subnets and Security Groups"
-description: "Design and troubleshoot cloud networks: address planning, subnets, routing, NSGs and security groups, private connectivity to on-premises, and DNS for domain-joined servers."
+description: "Azure VNet and AWS VPC networking explained: address planning, subnets, routing, NSGs and security groups, on-premises connectivity and DNS."
 category: cloud
 level: Intermediate
 order: 4

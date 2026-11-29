@@ -1,6 +1,6 @@
 ---
 title: "Safe Ansible Changes: Idempotency, Check Mode and Ansible Vault"
-description: "Write Ansible tasks that can run again safely, preview changes with --check and --diff, test new code on a canary, and keep secrets encrypted with Ansible Vault."
+description: "Write Ansible tasks that are safe to re-run, preview changes with --check and --diff, test on a canary, and encrypt secrets with Ansible Vault."
 category: ansible
 level: Advanced
 order: 31

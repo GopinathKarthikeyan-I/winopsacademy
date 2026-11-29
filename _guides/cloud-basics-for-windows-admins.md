@@ -1,6 +1,6 @@
 ---
 title: "Cloud Basics for Windows Admins: IaaS, PaaS, Regions and Shared Responsibility"
-description: "The cloud concepts every Windows admin needs: IaaS vs PaaS vs SaaS, regions and availability zones, the shared responsibility model, cost basics, and how Azure and AWS names map to each other."
+description: "Cloud basics for Windows admins: IaaS vs PaaS vs SaaS, regions and zones, shared responsibility, cost basics, and how Azure and AWS terms map."
 category: cloud
 level: Beginner
 order: 1

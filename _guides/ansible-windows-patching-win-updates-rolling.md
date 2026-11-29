@@ -1,6 +1,6 @@
 ---
 title: "Patch Windows Servers with Ansible: win_updates and Rolling Batches"
-description: "Automate monthly Windows patching with Ansible: pre-checks, win_updates with categories and reboots, rolling batches with serial and failure limits, and a post-patch report."
+description: "Automate Windows patching with Ansible: pre-checks, win_updates with reboots, rolling batches with serial and failure limits, and a post-patch report."
 category: ansible
 level: Advanced
 order: 30

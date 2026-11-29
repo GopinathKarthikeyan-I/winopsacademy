@@ -1,6 +1,6 @@
 ---
 title: "Centralise Windows Logs with Windows Event Forwarding"
-description: "Collect event logs from many Windows servers into one collector with built-in Windows Event Forwarding (WEF): set up the collector, subscriptions, Group Policy, and useful queries."
+description: "Collect event logs from many Windows servers in one place with built-in Windows Event Forwarding (WEF): collector, subscriptions, Group Policy and queries."
 category: monitoring
 level: Intermediate
 order: 3

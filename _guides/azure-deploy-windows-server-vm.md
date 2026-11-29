@@ -1,6 +1,6 @@
 ---
 title: "Deploy a Windows Server VM in Azure (Portal and PowerShell)"
-description: "Create a Windows Server VM in Azure step by step: resource group, size, image, network and NSG, secure admin access with Bastion or restricted RDP, and cleaning up to avoid charges."
+description: "Create a Windows Server VM in Azure step by step: resource group, size, network and NSG, secure access with Bastion, and cleanup to avoid charges."
 category: cloud
 level: Beginner
 order: 2

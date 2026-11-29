@@ -1,6 +1,6 @@
 ---
 title: "Cloud Storage and Backup for Windows Servers"
-description: "Disks, file shares and object storage in Azure and AWS explained for Windows admins, plus how to back up and restore cloud VMs – snapshots, backup vaults, retention and restore tests."
+description: "Azure and AWS disks, file shares and object storage for Windows admins, plus backing up and restoring cloud VMs with snapshots and backup vaults."
 category: cloud
 level: Intermediate
 order: 5

@@ -1,6 +1,6 @@
 ---
 title: "Ansible for Windows Admins: Manage Windows Servers from Git and Jenkins"
-description: "Learn the Ansible basics, install it next to Jenkins, connect to a Windows Server over SSH, write your first playbook in Git and let Jenkins run it against your servers with one click – step by step."
+description: "Ansible basics for Windows admins: connect to Windows Server over SSH, write your first playbook in Git, and run it from Jenkins with one click."
 category: ansible
 level: Beginner
 series: git-jenkins-ansible

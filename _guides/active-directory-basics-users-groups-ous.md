@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Basics: Users, Groups and OUs"
-description: "What Active Directory is, how domains, OUs, users and groups fit together, and the everyday tasks – create users, reset passwords, manage groups – in the GUI and PowerShell."
+description: "Active Directory basics: how domains, OUs, users and groups fit together, plus creating users and resetting passwords in the GUI and PowerShell."
 category: windows-server
 level: Beginner
 order: 3
