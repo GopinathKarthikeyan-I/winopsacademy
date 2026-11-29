@@ -90,6 +90,8 @@ terraform destroy           # remove everything this config manages (lab only!)
 
 The **plan** is your change record: `+` create, `~` update in place, `-/+` **replace** (destroy and recreate – watch out for these on servers), `-` destroy.
 
+{% include diagram.html name="terraform-flow" %}
+
 ## State – handle with care
 
 Terraform stores what it built in **state** (`terraform.tfstate`). Rules:

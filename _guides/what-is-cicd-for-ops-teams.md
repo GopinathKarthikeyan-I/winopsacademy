@@ -38,6 +38,8 @@ For an ops team, "the change" might be:
 | Infrastructure (Terraform) | `terraform validate`, `plan` | `apply` after plan review |
 | Documentation/runbooks | Link checks | Publish to the wiki |
 
+{% include diagram.html name="cicd-pipeline" %}
+
 ## Why it reduces risk
 
 - **Small changes** are easier to review, test and roll back than big-bang changes.

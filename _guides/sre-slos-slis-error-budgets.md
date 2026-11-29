@@ -49,6 +49,8 @@ The error budget is how much failure you're **allowed** in the period.
 
 With request-based SLIs, it's counted in requests: at 99.9% and 10 million requests a month, you may fail **10,000** of them.
 
+{% include diagram.html name="error-budget" %}
+
 ## Using the budget
 
 The budget turns arguments into decisions:

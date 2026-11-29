@@ -23,6 +23,8 @@ Test-WSMan SRV01                 # from your machine – does WinRM answer?
 Enable-PSRemoting -Force         # on the server, as admin, if needed
 ```
 
+{% include diagram.html name="ps-remoting" %}
+
 ## Interactive: Enter-PSSession
 
 Like SSH for Windows – one server, interactive:

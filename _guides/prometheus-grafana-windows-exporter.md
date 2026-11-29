@@ -25,6 +25,8 @@ windows_exporter :9182  ◄─scrape── Prometheus :9090 ──► Grafana :3
 
 Prometheus **pulls** ("scrapes") metrics over HTTP every few seconds from **exporters** running on each target.
 
+{% include diagram.html name="prometheus-stack" %}
+
 ## 1. Install windows_exporter on Windows
 
 Download the latest **windows_exporter** MSI from the project's GitHub releases page (`prometheus-community/windows_exporter`) and install it:
