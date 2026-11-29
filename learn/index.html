@@ -25,6 +25,7 @@ description: "Step-by-step guides for Windows admins moving into automation, Dev
       <span class="ico" aria-hidden="true">{{ c.icon }}</span>
       <h3>{{ c.name }}</h3>
       <p>{{ c.desc }}</p>
+      <span class="trackbar mini" data-track="{{ c.slug }}" hidden></span>
       <span class="count">{% if n > 0 %}{{ n }} guide{% if n > 1 %}s{% endif %}{% else %}Coming soon{% endif %}</span>
     </a>
     {% endfor %}
@@ -61,6 +62,7 @@ description: "Step-by-step guides for Windows admins moving into automation, Dev
 </div></section>
 {% endif %}
 
+{% include tracks-json.html %}
 <script>
 var GUIDES=[{% for g in site.guides %}{% assign c = site.data.categories | where: "slug", g.category | first %}{% capture kw %}{% if g.tags %}{{ g.tags | join: ' ' }}{% endif %} {% if g.keywords %}{{ g.keywords | join: ' ' }}{% endif %}{% endcapture %}{"t":{{ g.title | jsonify }},"u":{{ g.url | relative_url | jsonify }},"d":{{ g.description | jsonify }},"c":{{ c.name | jsonify }},"l":{{ g.level | jsonify }},"k":{{ kw | strip | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}];
 (function(){
