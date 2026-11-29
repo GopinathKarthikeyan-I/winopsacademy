@@ -1,0 +1,38 @@
+<svg class="dg-svg" viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-git-branch-pr" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-git-branch-pr">Git feature branch and pull request flow into a protected main branch</title><defs><marker id="ah-git-branch-pr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<text class="l-en" x="22.0" y="52.0" font-size="13.0" font-weight="800" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="22.0" y="52.0">main</tspan></text>
+<text class="l-ta" x="22.0" y="52.0" font-size="12.3" font-weight="800" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="22.0" y="52.0">main</tspan></text>
+<path d="M30 76 H400" stroke="#0B1A2E" stroke-width="3"/>
+<path d="M140 76 C160 76 160 170 200 170 H270 C305 170 305 76 330 76" fill="none" stroke="#C99A2E" stroke-width="3"/>
+<circle cx="60" cy="76" r="9" fill="#0B1A2E"/>
+<circle cx="140" cy="76" r="9" fill="#0B1A2E"/>
+<circle cx="330" cy="76" r="11" fill="#E8B64C" stroke="#0B1A2E" stroke-width="2"/>
+<circle cx="205" cy="170" r="8" fill="#E8B64C"/>
+<circle cx="260" cy="170" r="8" fill="#E8B64C"/>
+<text class="l-en" x="232.0" y="194.0" font-size="12.5" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#8A6414"><tspan x="232.0" y="194.0">feature/fix-dns</tspan></text>
+<text class="l-ta" x="232.0" y="194.0" font-size="11.9" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#8A6414"><tspan x="232.0" y="194.0">feature/fix-dns</tspan></text>
+<text class="l-en" x="330.0" y="50.0" font-size="12.0" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="330.0" y="50.0">merge</tspan></text>
+<text class="l-ta" x="330.0" y="50.0" font-size="11.4" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="330.0" y="50.0">merge</tspan></text>
+<rect x="170" y="106" width="130" height="34" rx="8" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="235.0" y="123.0" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="235.0" y="123.0">Pull request</tspan></text>
+<text class="l-ta" x="235.0" y="123.0" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="235.0" y="123.0">Pull request</tspan></text>
+<circle cx="36" cy="232" r="11" fill="#E8B64C"/>
+<text x="36" y="232" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">1</text>
+<text class="l-en" x="56.0" y="232.0" font-size="13.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="232.0">git switch -c feature/fix-dns</tspan></text>
+<text class="l-ta" x="56.0" y="232.0" font-size="12.3" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="232.0">git switch -c feature/fix-dns</tspan></text>
+<circle cx="36" cy="266" r="11" fill="#E8B64C"/>
+<text x="36" y="266" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">2</text>
+<text class="l-en" x="56.0" y="266.0" font-size="13.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="266.0">Commit small, clear changes</tspan></text>
+<text class="l-ta" x="56.0" y="266.0" font-size="12.3" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="266.0">சிறிய, தெளிவான commits</tspan></text>
+<circle cx="36" cy="300" r="11" fill="#E8B64C"/>
+<text x="36" y="300" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">3</text>
+<text class="l-en" x="56.0" y="300.0" font-size="13.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="300.0">git push, then open a pull request</tspan></text>
+<text class="l-ta" x="56.0" y="300.0" font-size="12.3" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="300.0">git push, பிறகு pull request</tspan></text>
+<circle cx="36" cy="334" r="11" fill="#E8B64C"/>
+<text x="36" y="334" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">4</text>
+<text class="l-en" x="56.0" y="334.0" font-size="13.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="334.0">Review + automatic checks pass</tspan></text>
+<text class="l-ta" x="56.0" y="334.0" font-size="12.3" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="334.0">Review + automatic checks pass</tspan></text>
+<circle cx="36" cy="368" r="11" fill="#E8B64C"/>
+<text x="36" y="368" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">5</text>
+<text class="l-en" x="56.0" y="368.0" font-size="13.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="368.0">Merge into protected main</tspan></text>
+<text class="l-ta" x="56.0" y="368.0" font-size="12.3" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#0B1A2E"><tspan x="56.0" y="368.0">Protected main-ல் merge</tspan></text>
+</svg>

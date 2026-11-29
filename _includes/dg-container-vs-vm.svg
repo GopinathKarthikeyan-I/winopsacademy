@@ -1,0 +1,49 @@
+<svg class="dg-svg" viewBox="0 0 420 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-container-vs-vm" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-container-vs-vm">Virtual machines versus containers: what each one shares</title><defs><marker id="ah-container-vs-vm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<text class="l-en" x="107.0" y="18.0" font-size="14.0" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="18.0">Virtual machines</tspan></text>
+<text class="l-ta" x="107.0" y="18.0" font-size="13.3" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="18.0">Virtual machines</tspan></text>
+<text class="l-en" x="313.0" y="18.0" font-size="14.0" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="313.0" y="18.0">Containers</tspan></text>
+<text class="l-ta" x="313.0" y="18.0" font-size="13.3" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="313.0" y="18.0">Containers</tspan></text>
+<rect x="15" y="38" width="88" height="44" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="59.0" y="60.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="59.0" y="60.0">App A</tspan></text>
+<text class="l-ta" x="59.0" y="60.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="59.0" y="60.0">App A</tspan></text>
+<rect x="111" y="38" width="88" height="44" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="155.0" y="60.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="155.0" y="60.0">App B</tspan></text>
+<text class="l-ta" x="155.0" y="60.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="155.0" y="60.0">App B</tspan></text>
+<rect x="220" y="38" width="88" height="44" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="264.0" y="60.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="264.0" y="60.0">App A</tspan></text>
+<text class="l-ta" x="264.0" y="60.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="264.0" y="60.0">App A</tspan></text>
+<rect x="316" y="38" width="88" height="44" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="360.0" y="60.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="360.0" y="60.0">App B</tspan></text>
+<text class="l-ta" x="360.0" y="60.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="360.0" y="60.0">App B</tspan></text>
+<rect x="15" y="90" width="88" height="44" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="59.0" y="112.0" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="59.0" y="112.0">Guest OS</tspan></text>
+<text class="l-ta" x="59.0" y="112.0" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="59.0" y="112.0">Guest OS</tspan></text>
+<rect x="111" y="90" width="88" height="44" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="155.0" y="112.0" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="155.0" y="112.0">Guest OS</tspan></text>
+<text class="l-ta" x="155.0" y="112.0" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="155.0" y="112.0">Guest OS</tspan></text>
+<rect x="220" y="90" width="184" height="44" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="312.0" y="112.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="112.0">Container runtime</tspan></text>
+<text class="l-ta" x="312.0" y="112.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="112.0">Container runtime</tspan></text>
+<rect x="15" y="142" width="184" height="44" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="107.0" y="164.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="164.0">Hypervisor</tspan></text>
+<text class="l-ta" x="107.0" y="164.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="164.0">Hypervisor</tspan></text>
+<rect x="220" y="142" width="184" height="44" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="312.0" y="164.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="312.0" y="164.0">Host OS (shared kernel)</tspan></text>
+<text class="l-ta" x="312.0" y="156.5" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="312.0" y="156.5">Host OS</tspan><tspan x="312.0" y="171.5">(பகிரப்பட்ட kernel)</tspan></text>
+<rect x="15" y="194" width="184" height="44" rx="10" fill="#F5F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
+<text class="l-en" x="107.0" y="216.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="107.0" y="216.0">Hardware</tspan></text>
+<text class="l-ta" x="107.0" y="216.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="107.0" y="216.0">Hardware</tspan></text>
+<rect x="220" y="194" width="184" height="44" rx="10" fill="#F5F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
+<text class="l-en" x="312.0" y="216.0" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="312.0" y="216.0">Hardware</tspan></text>
+<text class="l-ta" x="312.0" y="216.0" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="312.0" y="216.0">Hardware</tspan></text>
+<rect x="15" y="256" width="184" height="76" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="107.0" y="285.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="285.9">Full OS each</tspan></text>
+<text class="l-en" x="107.0" y="303.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="303.4">GBs · starts in minutes</tspan></text>
+<text class="l-ta" x="107.0" y="278.7" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="278.7">ஒவ்வொன்றுக்கும்</tspan><tspan x="107.0" y="293.1">முழு OS</tspan></text>
+<text class="l-ta" x="107.0" y="310.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="107.0" y="310.0">GBs · நிமிடங்களில் start</tspan></text>
+<rect x="220" y="256" width="184" height="76" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="312.0" y="285.9" font-size="13.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="285.9">Shares the kernel</tspan></text>
+<text class="l-en" x="312.0" y="303.4" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="303.4">MBs · starts in seconds</tspan></text>
+<text class="l-ta" x="312.0" y="285.9" font-size="12.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="285.9">Kernel-ஐ பகிரும்</tspan></text>
+<text class="l-ta" x="312.0" y="303.0" font-size="10.8" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="312.0" y="303.0">MBs · விநாடிகளில் start</tspan></text>
+</svg>

@@ -1,0 +1,47 @@
+<svg class="dg-svg" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-ansible-architecture" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-ansible-architecture">Ansible control node with inventory, group_vars and playbook managing Windows and Linux hosts</title><defs><marker id="ah-ansible-architecture" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="15" y="10" width="390" height="176" rx="14" fill="none" stroke="#8AA0B8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="l-en" x="27.0" y="24.0" font-size="12.0" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="27.0" y="24.0">Control node (Linux)</tspan></text>
+<text class="l-ta" x="27.0" y="24.0" font-size="11.4" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#5A6775"><tspan x="27.0" y="24.0">Control node (Linux)</tspan></text>
+<rect x="30" y="40" width="170" height="54" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="115.0" y="58.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="58.5">Inventory</tspan></text>
+<text class="l-en" x="115.0" y="77.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="77.0">Hosts in groups</tspan></text>
+<text class="l-ta" x="115.0" y="58.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="58.8">Inventory</tspan></text>
+<text class="l-ta" x="115.0" y="76.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="115.0" y="76.6">Groups-ல் hosts</tspan></text>
+<rect x="220" y="40" width="170" height="54" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="305.0" y="58.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="58.5">group_vars</tspan></text>
+<text class="l-en" x="305.0" y="77.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="77.0">Settings per group</tspan></text>
+<text class="l-ta" x="305.0" y="58.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="58.8">group_vars</tspan></text>
+<text class="l-ta" x="305.0" y="76.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="305.0" y="76.6">Group-க்கான settings</tspan></text>
+<rect x="30" y="112" width="360" height="58" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="132.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="132.5">Playbook</tspan></text>
+<text class="l-en" x="210.0" y="151.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="151.0">Tasks in order, using idempotent modules</tspan></text>
+<text class="l-ta" x="210.0" y="132.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="132.8">Playbook</tspan></text>
+<text class="l-ta" x="210.0" y="150.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="150.6">வரிசையான tasks, idempotent modules</tspan></text>
+<path d="M120.0 188.0 L105.0 254.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-architecture)"/>
+<g class="lbl">
+<text class="l-en" x="100.0" y="222.0" font-size="12.0" font-weight="500" text-anchor="end" dominant-baseline="central" fill="#3C4A5A"><tspan x="100.0" y="222.0">WinRM or SSH</tspan></text>
+<text class="l-ta" x="100.0" y="215.0" font-size="11.4" font-weight="500" text-anchor="end" dominant-baseline="central" fill="#3C4A5A"><tspan x="100.0" y="215.0">WinRM</tspan><tspan x="100.0" y="229.0">அல்லது SSH</tspan></text>
+</g>
+<path d="M300.0 188.0 L315.0 254.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-architecture)"/>
+<g class="lbl">
+<text class="l-en" x="322.0" y="222.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="322.0" y="222.0">SSH</tspan></text>
+<text class="l-ta" x="322.0" y="222.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="322.0" y="222.0">SSH</tspan></text>
+</g>
+<rect x="15" y="256" width="180" height="62" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="105.0" y="278.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="105.0" y="278.5">Windows servers</tspan></text>
+<text class="l-en" x="105.0" y="297.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="105.0" y="297.0">win_* modules</tspan></text>
+<text class="l-ta" x="105.0" y="278.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="105.0" y="278.8">Windows servers</tspan></text>
+<text class="l-ta" x="105.0" y="296.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="105.0" y="296.6">win_* modules</tspan></text>
+<rect x="225" y="256" width="180" height="62" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="315.0" y="278.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="315.0" y="278.5">Linux servers</tspan></text>
+<text class="l-en" x="315.0" y="297.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="315.0" y="297.0">SSH + Python</tspan></text>
+<text class="l-ta" x="315.0" y="278.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="315.0" y="278.8">Linux servers</tspan></text>
+<text class="l-ta" x="315.0" y="296.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="315.0" y="296.6">SSH + Python</tspan></text>
+<path d="M105.0 320.0 L170.0 356.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-architecture)"/>
+<path d="M315.0 320.0 L250.0 356.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-architecture)"/>
+<rect x="60" y="358" width="300" height="50" rx="10" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="374.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="374.5">Recap: ok · changed · failed</tspan></text>
+<text class="l-en" x="210.0" y="393.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="393.0">Per host, after every run</tspan></text>
+<text class="l-ta" x="210.0" y="374.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="374.8">Recap: ok · changed · failed</tspan></text>
+<text class="l-ta" x="210.0" y="392.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="210.0" y="392.6">ஒவ்வொரு run-க்கும், host வாரியாக</tspan></text>
+</svg>

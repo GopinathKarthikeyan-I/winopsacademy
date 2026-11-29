@@ -1,0 +1,47 @@
+<svg class="dg-svg" viewBox="0 0 420 492" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-dc-locator" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-dc-locator">DC locator: how a Windows client finds a domain controller in its site</title><defs><marker id="ah-dc-locator" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="62" y="12" width="343" height="64" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="233.5" y="35.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="35.5">Ask DNS for SRV records</tspan></text>
+<text class="l-en" x="233.5" y="54.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="54.0">_ldap._tcp.&lt;site&gt;._sites.dc._msdcs.contoso.local</tspan></text>
+<text class="l-ta" x="233.5" y="35.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="35.8">DNS-இடம் SRV records கேள்</tspan></text>
+<text class="l-ta" x="233.5" y="53.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="53.6">_ldap._tcp.&lt;site&gt;._sites.dc._msdcs.contoso.local</tspan></text>
+<circle cx="44" cy="44.0" r="11" fill="#E8B64C"/>
+<text x="44" y="44.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">1</text>
+<rect x="62" y="94" width="343" height="64" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="233.5" y="117.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="117.5">DNS returns DCs</tspan></text>
+<text class="l-en" x="233.5" y="136.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="136.0">Name, port, priority, weight</tspan></text>
+<text class="l-ta" x="233.5" y="117.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="117.8">DNS DC-களின் list தரும்</tspan></text>
+<text class="l-ta" x="233.5" y="135.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="135.6">Name, port, priority, weight</tspan></text>
+<circle cx="44" cy="126.0" r="11" fill="#E8B64C"/>
+<text x="44" y="126.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">2</text>
+<path d="M233.5 77.0 L233.5 92.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-dc-locator)"/>
+<rect x="62" y="176" width="343" height="64" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="233.5" y="199.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="199.5">LDAP ping (UDP 389)</tspan></text>
+<text class="l-en" x="233.5" y="218.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="218.0">Client contacts the DCs it was given</tspan></text>
+<text class="l-ta" x="233.5" y="199.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="199.8">LDAP ping (UDP 389)</tspan></text>
+<text class="l-ta" x="233.5" y="217.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="217.6">கிடைத்த DC-களை client தொடர்பு கொள்ளும்</tspan></text>
+<circle cx="44" cy="208.0" r="11" fill="#E8B64C"/>
+<text x="44" y="208.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">3</text>
+<path d="M233.5 159.0 L233.5 174.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-dc-locator)"/>
+<rect x="62" y="258" width="343" height="64" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="233.5" y="281.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="281.5">First DC to reply answers</tspan></text>
+<text class="l-en" x="233.5" y="300.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="300.0">It also tells the client its correct site</tspan></text>
+<text class="l-ta" x="233.5" y="281.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="281.8">முதலில் பதில் தரும் DC</tspan></text>
+<text class="l-ta" x="233.5" y="299.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="233.5" y="299.6">Client-ன் சரியான site-ஐயும் சொல்லும்</tspan></text>
+<circle cx="44" cy="290.0" r="11" fill="#E8B64C"/>
+<text x="44" y="290.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">4</text>
+<path d="M233.5 241.0 L233.5 256.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-dc-locator)"/>
+<rect x="62" y="340" width="343" height="64" rx="10" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="233.5" y="363.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="233.5" y="363.5">Client caches the DC</tspan></text>
+<text class="l-en" x="233.5" y="382.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="233.5" y="382.0">Check with: nltest /dsgetdc:contoso.local</tspan></text>
+<text class="l-ta" x="233.5" y="363.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="233.5" y="363.8">Client DC-ஐ cache செய்யும்</tspan></text>
+<text class="l-ta" x="233.5" y="381.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="233.5" y="381.6">Check: nltest /dsgetdc:contoso.local</tspan></text>
+<circle cx="44" cy="372.0" r="11" fill="#E8B64C"/>
+<text x="44" y="372.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">5</text>
+<path d="M233.5 323.0 L233.5 338.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-dc-locator)"/>
+<path d="M62.0 300.0 L14.0 300.0 L14.0 30.0 L60.0 30.0" fill="none" stroke="#B04A4A" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#ah-dc-locator)"/>
+<text class="l-en" x="210.0" y="420.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="420.0">↺ Wrong site? The client repeats step 1 with its correct site</tspan></text>
+<text class="l-ta" x="210.0" y="413.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="413.0">↺ தவறான site? சரியான site-உடன்</tspan><tspan x="210.0" y="427.0">client படி 1-ஐ மீண்டும் செய்யும்</tspan></text>
+<rect x="50" y="444" width="355" height="36" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="227.5" y="462.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="227.5" y="462.0">No SRV records = “no domain controller found”</tspan></text>
+<text class="l-ta" x="227.5" y="462.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="227.5" y="462.0">SRV records இல்லை = “DC கிடைக்கவில்லை”</tspan></text>
+</svg>

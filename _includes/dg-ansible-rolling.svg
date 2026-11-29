@@ -1,0 +1,64 @@
+<svg class="dg-svg" viewBox="0 0 420 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-ansible-rolling" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-ansible-rolling">Rolling patching with Ansible serial batches and a failure limit</title><defs><marker id="ah-ansible-rolling" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="15" y="14" width="125" height="58" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="77.5" y="34.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="34.5">Batch 1</tspan></text>
+<text class="l-en" x="77.5" y="53.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="53.0">serial: 2</tspan></text>
+<text class="l-ta" x="77.5" y="34.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="34.8">Batch 1</tspan></text>
+<text class="l-ta" x="77.5" y="52.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="52.6">serial: 2</tspan></text>
+<rect x="155" y="26" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="176.0" y="43.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="43.0">S1</tspan></text>
+<text class="l-ta" x="176.0" y="43.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="43.0">S1</tspan></text>
+<rect x="205" y="26" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="226.0" y="43.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="43.0">S2</tspan></text>
+<text class="l-ta" x="226.0" y="43.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="43.0">S2</tspan></text>
+<path d="M77.0 74.0 L77.0 116.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-rolling)"/>
+<text class="l-en" x="95.0" y="95.0" font-size="12.0" font-weight="600" text-anchor="start" dominant-baseline="central" fill="#155B30"><tspan x="95.0" y="95.0">Health check OK → next batch</tspan></text>
+<text class="l-ta" x="95.0" y="95.0" font-size="11.4" font-weight="600" text-anchor="start" dominant-baseline="central" fill="#155B30"><tspan x="95.0" y="95.0">Health check OK → அடுத்த batch</tspan></text>
+<rect x="15" y="118" width="125" height="58" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="77.5" y="138.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="138.5">Batch 2</tspan></text>
+<text class="l-en" x="77.5" y="157.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="157.0">serial: 5</tspan></text>
+<text class="l-ta" x="77.5" y="138.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="138.8">Batch 2</tspan></text>
+<text class="l-ta" x="77.5" y="156.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="156.6">serial: 5</tspan></text>
+<rect x="155" y="130" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="176.0" y="147.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="147.0">S3</tspan></text>
+<text class="l-ta" x="176.0" y="147.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="147.0">S3</tspan></text>
+<rect x="205" y="130" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="226.0" y="147.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="147.0">S4</tspan></text>
+<text class="l-ta" x="226.0" y="147.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="147.0">S4</tspan></text>
+<rect x="255" y="130" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="276.0" y="147.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="276.0" y="147.0">S5</tspan></text>
+<text class="l-ta" x="276.0" y="147.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="276.0" y="147.0">S5</tspan></text>
+<rect x="305" y="130" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="326.0" y="147.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="326.0" y="147.0">S6</tspan></text>
+<text class="l-ta" x="326.0" y="147.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="326.0" y="147.0">S6</tspan></text>
+<rect x="355" y="130" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="376.0" y="147.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="376.0" y="147.0">S7</tspan></text>
+<text class="l-ta" x="376.0" y="147.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="376.0" y="147.0">S7</tspan></text>
+<path d="M77.0 178.0 L77.0 220.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-ansible-rolling)"/>
+<text class="l-en" x="95.0" y="199.0" font-size="12.0" font-weight="600" text-anchor="start" dominant-baseline="central" fill="#155B30"><tspan x="95.0" y="199.0">Health check OK → next batch</tspan></text>
+<text class="l-ta" x="95.0" y="199.0" font-size="11.4" font-weight="600" text-anchor="start" dominant-baseline="central" fill="#155B30"><tspan x="95.0" y="199.0">Health check OK → அடுத்த batch</tspan></text>
+<rect x="15" y="222" width="125" height="58" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="77.5" y="242.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="242.5">Batch 3</tspan></text>
+<text class="l-en" x="77.5" y="261.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="261.0">the rest</tspan></text>
+<text class="l-ta" x="77.5" y="242.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="242.8">Batch 3</tspan></text>
+<text class="l-ta" x="77.5" y="260.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="77.5" y="260.6">மீதம்</tspan></text>
+<rect x="155" y="234" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="176.0" y="251.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="251.0">S8</tspan></text>
+<text class="l-ta" x="176.0" y="251.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="176.0" y="251.0">S8</tspan></text>
+<rect x="205" y="234" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="226.0" y="251.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="251.0">S9</tspan></text>
+<text class="l-ta" x="226.0" y="251.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="226.0" y="251.0">S9</tspan></text>
+<rect x="255" y="234" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="276.0" y="251.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="276.0" y="251.0">S10</tspan></text>
+<text class="l-ta" x="276.0" y="251.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="276.0" y="251.0">S10</tspan></text>
+<rect x="305" y="234" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="326.0" y="251.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="326.0" y="251.0">S11</tspan></text>
+<text class="l-ta" x="326.0" y="251.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="326.0" y="251.0">S11</tspan></text>
+<rect x="355" y="234" width="42" height="34" rx="7" fill="#E2F4E8" stroke="#8CC9A0" stroke-width="1.5"/>
+<text class="l-en" x="376.0" y="251.0" font-size="12.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="376.0" y="251.0">…</tspan></text>
+<text class="l-ta" x="376.0" y="251.0" font-size="11.4" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#155B30"><tspan x="376.0" y="251.0">…</tspan></text>
+<rect x="15" y="326" width="390" height="52" rx="10" fill="#FDE8E8" stroke="#E3A0A0" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="343.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="343.5">Too many failures → stop the rollout</tspan></text>
+<text class="l-en" x="210.0" y="362.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="362.0">max_fail_percentage protects the remaining servers</tspan></text>
+<text class="l-ta" x="210.0" y="343.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="343.8">அதிக failures → rollout நிறுத்து</tspan></text>
+<text class="l-ta" x="210.0" y="361.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="361.6">max_fail_percentage மீதி servers-ஐ காக்கும்</tspan></text>
+</svg>

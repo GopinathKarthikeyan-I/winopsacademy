@@ -1,0 +1,46 @@
+<svg class="dg-svg" viewBox="0 0 420 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-gpo-lsdou" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-gpo-lsdou">Group Policy processing order: Local, Site, Domain, OU, child OU – last applied wins</title><defs><marker id="ah-gpo-lsdou" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="70" y="14" width="320" height="52" rx="10" fill="#F5F6F8" stroke="#C9D1DA" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="31.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="230.0" y="31.5">Local policy</tspan></text>
+<text class="l-en" x="230.0" y="50.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="230.0" y="50.0">On the machine itself</tspan></text>
+<text class="l-ta" x="230.0" y="31.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="230.0" y="31.8">Local policy</tspan></text>
+<text class="l-ta" x="230.0" y="49.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#3C4A5A"><tspan x="230.0" y="49.6">Machine-லேயே உள்ளது</tspan></text>
+<circle cx="52" cy="40.0" r="11" fill="#E8B64C"/>
+<text x="52" y="40.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">1</text>
+<rect x="70" y="82" width="320" height="52" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="99.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="99.5">Site</tspan></text>
+<text class="l-en" x="230.0" y="118.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="118.0">GPOs linked to the AD site</tspan></text>
+<text class="l-ta" x="230.0" y="99.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="99.8">Site</tspan></text>
+<text class="l-ta" x="230.0" y="117.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="117.6">AD site-க்கு link செய்தவை</tspan></text>
+<circle cx="52" cy="108.0" r="11" fill="#E8B64C"/>
+<text x="52" y="108.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">2</text>
+<path d="M230.0 67.0 L230.0 80.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-gpo-lsdou)"/>
+<rect x="70" y="150" width="320" height="52" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="167.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="167.5">Domain</tspan></text>
+<text class="l-en" x="230.0" y="186.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="186.0">e.g. Default Domain Policy</tspan></text>
+<text class="l-ta" x="230.0" y="167.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="167.8">Domain</tspan></text>
+<text class="l-ta" x="230.0" y="185.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="185.6">எ.கா. Default Domain Policy</tspan></text>
+<circle cx="52" cy="176.0" r="11" fill="#E8B64C"/>
+<text x="52" y="176.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">3</text>
+<path d="M230.0 135.0 L230.0 148.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-gpo-lsdou)"/>
+<rect x="70" y="218" width="320" height="52" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="235.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="235.5">OU: Servers</tspan></text>
+<text class="l-en" x="230.0" y="254.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="254.0">GPOs linked to the OU</tspan></text>
+<text class="l-ta" x="230.0" y="235.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="235.8">OU: Servers</tspan></text>
+<text class="l-ta" x="230.0" y="253.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="253.6">OU-க்கு link செய்தவை</tspan></text>
+<circle cx="52" cy="244.0" r="11" fill="#E8B64C"/>
+<text x="52" y="244.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">4</text>
+<path d="M230.0 203.0 L230.0 216.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-gpo-lsdou)"/>
+<rect x="70" y="286" width="320" height="52" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="303.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="230.0" y="303.5">Child OU: Web</tspan></text>
+<text class="l-en" x="230.0" y="322.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="230.0" y="322.0">Closest to the object – applied last</tspan></text>
+<text class="l-ta" x="230.0" y="303.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="230.0" y="303.8">Child OU: Web</tspan></text>
+<text class="l-ta" x="230.0" y="321.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="230.0" y="321.6">Object-க்கு அருகில் – கடைசியாக apply</tspan></text>
+<circle cx="52" cy="312.0" r="11" fill="#E8B64C"/>
+<text x="52" y="312.0" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E">5</text>
+<path d="M230.0 271.0 L230.0 284.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-gpo-lsdou)"/>
+<rect x="70" y="356" width="320" height="62" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="230.0" y="378.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="378.5">On a conflict, the last applied wins</tspan></text>
+<text class="l-en" x="230.0" y="397.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="397.0">Except “Enforced” links, which can’t be overridden</tspan></text>
+<text class="l-ta" x="230.0" y="370.7" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="370.7">Conflict வந்தால் கடைசியாக</tspan><tspan x="230.0" y="386.9">apply ஆனதே வெல்லும்</tspan></text>
+<text class="l-ta" x="230.0" y="404.7" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="230.0" y="404.7">“Enforced” link-களை override செய்ய முடியாது</tspan></text>
+</svg>
