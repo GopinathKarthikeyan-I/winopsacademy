@@ -25,6 +25,8 @@ IIS (Internet Information Services) is Windows Server's web server. Many interna
 
 App pools isolate apps from each other: if one crashes or leaks memory, the others keep running. Give important apps their own pool.
 
+{% include diagram.html name="iis-request-flow" %}
+
 ## Create a site with PowerShell
 
 ```powershell

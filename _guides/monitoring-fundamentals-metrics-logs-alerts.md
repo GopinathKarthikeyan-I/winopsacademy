@@ -40,6 +40,8 @@ For any service, start with these (from Google's SRE book):
 
 For servers specifically, the **USE** method helps: for each resource, check **U**tilisation, **S**aturation and **E**rrors.
 
+{% include diagram.html name="monitoring-signals" %}
+
 ## Black-box and white-box monitoring
 
 - **Black-box**: test from the outside like a user – "does the login page load in under 2 seconds?" (synthetic checks, URL probes). Tells you users are affected.

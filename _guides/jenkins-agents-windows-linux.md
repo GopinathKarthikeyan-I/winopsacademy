@@ -20,6 +20,8 @@ In the beginner guides, Jenkins ran everything on its own server (the **controll
 
 Once you have agents, set the controller's **Number of executors** to `0` (**Manage Jenkins → Nodes → Built-In Node → Configure**) so nothing runs there.
 
+{% include diagram.html name="jenkins-agents" %}
+
 ## Labels
 
 Each agent gets one or more **labels** such as `linux`, `ansible`, `windows`, `dc-east`. Pipelines ask for labels, not machine names:

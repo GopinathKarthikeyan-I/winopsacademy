@@ -32,6 +32,8 @@ You don't tell Kubernetes *"start 3 containers"*. You declare *"there should alw
 | **PersistentVolume(Claim)** | Storage that outlives pods | A disk / LUN |
 | **Namespace** | A logical partition of the cluster | A folder / environment |
 
+{% include diagram.html name="k8s-blocks" %}
+
 ## A minimal app
 
 `demo.yaml`:

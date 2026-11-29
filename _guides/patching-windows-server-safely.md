@@ -18,6 +18,8 @@ Patching is the most repeated job in Windows operations, and one of the riskiest
 - Updates are **cumulative**: the latest monthly update includes all earlier fixes for that Windows version. You don't install months one by one.
 - Servers get updates from **Windows Update** directly, from **WSUS** (your own approval server), or from a management tool like Configuration Manager or Azure Update Manager.
 
+{% include diagram.html name="patch-cycle" %}
+
 ## Before you patch: pre-checks
 
 Run these on each server (or across many with remoting – see the PowerShell track):

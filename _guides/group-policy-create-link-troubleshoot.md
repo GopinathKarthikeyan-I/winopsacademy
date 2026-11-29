@@ -39,6 +39,8 @@ Two switches change that:
 
 Use both sparingly; they make troubleshooting harder.
 
+{% include diagram.html name="gpo-lsdou" %}
+
 ## Create and link a GPO – the safe way
 
 1. Open **Group Policy Management** (`gpmc.msc`).

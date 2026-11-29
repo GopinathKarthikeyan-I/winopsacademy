@@ -12,6 +12,8 @@ keywords: [github pull request best practices, branch protection rules github, c
 
 When scripts can restart services across hundreds of servers, a second pair of eyes is cheap insurance. Pull requests (PRs) give you that review – and branch protection makes sure nobody skips it, not even in a hurry.
 
+{% include diagram.html name="git-branch-pr" %}
+
 ## What a good pull request looks like
 
 - **Small** – one change, ideally under a few hundred lines. Big PRs get skimmed, not reviewed.

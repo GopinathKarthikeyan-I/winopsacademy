@@ -66,6 +66,8 @@ Get-Service | Group-Object Status                       # how many running vs st
 Get-ChildItem C:\Logs -File | Measure-Object Length -Sum -Average
 ```
 
+{% include diagram.html name="ps-pipeline" %}
+
 ## Export the result
 
 ```powershell
