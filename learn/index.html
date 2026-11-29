@@ -35,7 +35,7 @@ description: "Step-by-step guides for Windows admins moving into automation, Dev
   <h2>Learning paths</h2>
   <p class="sub">Topics that build on each other, in the right order.</p>
   {% for lp in site.data.paths %}
-  {% assign parts = site.guides | where: "path", lp.id | sort: "part" %}
+  {% assign parts = site.guides | where: "series", lp.id | sort: "part" %}
   <div class="path">
     <span class="pill">{{ lp.level }}</span><span class="pill">{{ lp.parts }} parts</span>
     <h3>{{ lp.title }}</h3>
