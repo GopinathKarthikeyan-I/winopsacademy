@@ -233,4 +233,4 @@ Yes. They run the same Git commands underneath. Learn the commands once so you u
 
 ## What's next
 
-In **Part 2** you'll install Jenkins, connect it to this `winops-lab` repo and write a first pipeline (`jenkins/Jenkinsfile`) that runs your disk report automatically.
+In **[Part 2](/learn/jenkins-fundamentals-install-connect-git/)** you'll install Jenkins, connect it to this `winops-lab` repo and write a first pipeline (`jenkins/Jenkinsfile`) that checks every PowerShell script automatically – so a broken script never reaches a server.
