@@ -102,3 +102,7 @@ git-jenkins-tower:
   title: Git push triggers Jenkins, which lints and launches an Ansible Tower job template through the API and waits for the result
   en: Git is the source of truth, Jenkins checks and orchestrates, and Tower runs the playbook with its own credentials and audit log.
   ta: Git மூல ஆதாரம், Jenkins check செய்து ஒருங்கிணைக்கிறது, Tower தன் credentials, audit log உடன் playbook-ஐ இயக்குகிறது.
+git-gui-flow:
+  title: 'Everyday Git with a GUI: edit files, review changes, commit, push and pull'
+  en: Edit files in your repo folder, review the changes, commit them as a version, then push to GitHub – and pull to get other people’s work.
+  ta: Repo folder-ல் files-ஐ மாற்றி, changes-ஐ பார்த்து, version-ஆக commit செய்து, GitHub-க்கு push செய்யுங்கள் – மற்றவர்களின் மாற்றங்களை pull செய்யுங்கள்.
