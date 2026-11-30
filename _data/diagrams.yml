@@ -94,3 +94,11 @@ ad-replication:
   title: Active Directory replication within a site and between sites through bridgehead servers
   en: Within a site, DCs notify each other of changes within seconds. Between sites, bridgehead DCs replicate over site links on a schedule.
   ta: Site-க்குள் DC-கள் சில விநாடிகளில் மாற்றங்களை பகிர்கின்றன. Sites இடையே bridgehead DC-கள் site link schedule படி replicate செய்கின்றன.
+tower-building-blocks:
+  title: 'Ansible Tower building blocks: project, inventory, credential and job template with survey'
+  en: Tower pulls playbooks from Git, combines them with an inventory and an encrypted credential in a job template, and lets the right people run it as a simple form.
+  ta: Tower Git-இலிருந்து playbooks-ஐ எடுத்து, inventory, encrypt செய்த credential உடன் job template-ஆக இணைத்து, சரியான ஆட்கள் ஒரு எளிய form மூலம் இயக்க வழி செய்கிறது.
+git-jenkins-tower:
+  title: Git push triggers Jenkins, which lints and launches an Ansible Tower job template through the API and waits for the result
+  en: Git is the source of truth, Jenkins checks and orchestrates, and Tower runs the playbook with its own credentials and audit log.
+  ta: Git மூல ஆதாரம், Jenkins check செய்து ஒருங்கிணைக்கிறது, Tower தன் credentials, audit log உடன் playbook-ஐ இயக்குகிறது.
