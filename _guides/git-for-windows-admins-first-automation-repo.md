@@ -233,4 +233,6 @@ Yes. They run the same Git commands underneath. Learn the commands once so you u
 
 ## What's next
 
+Prefer buttons to commands? Everything in this guide can also be done in an app – see **[Working with Git using a GUI (GitHub Desktop and VS Code)](/learn/working-with-git-using-gui-github-desktop/)**.
+
 In **[Part 2](/learn/jenkins-fundamentals-install-connect-git/)** you'll install Jenkins, connect it to this `winops-lab` repo and write a first pipeline (`jenkins/Jenkinsfile`) that checks every PowerShell script automatically – so a broken script never reaches a server.
