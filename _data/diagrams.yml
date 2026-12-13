@@ -106,3 +106,7 @@ git-gui-flow:
   title: 'Everyday Git with a GUI: edit files, review changes, commit, push and pull'
   en: Edit files in your repo folder, review the changes, commit them as a version, then push to GitHub – and pull to get other people’s work.
   ta: Repo folder-ல் files-ஐ மாற்றி, changes-ஐ பார்த்து, version-ஆக commit செய்து, GitHub-க்கு push செய்யுங்கள் – மற்றவர்களின் மாற்றங்களை pull செய்யுங்கள்.
+github-pages-domain:
+  title: 'How a custom domain reaches your GitHub Pages site: visitor, DNS records, GitHub Pages servers, your repository'
+  en: The browser looks up your domain in DNS, gets GitHub's IP addresses, and GitHub Pages serves the files from the repository that claims that domain – over free HTTPS.
+  ta: Browser DNS-ல் உங்கள் domain-ஐ தேடி GitHub IP-களை பெறுகிறது; அந்த domain-ஐ claim செய்த repository-ன் files-ஐ GitHub Pages இலவச HTTPS மூலம் அனுப்புகிறது.
