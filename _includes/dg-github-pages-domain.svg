@@ -1,0 +1,41 @@
+<svg class="dg-svg" viewBox="0 0 420 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-github-pages-domain" font-family="Inter,system-ui,'Segoe UI','Noto Sans Tamil','Latha',sans-serif"><title id="t-github-pages-domain">How a custom domain reaches your GitHub Pages site: visitor, DNS records, GitHub Pages servers, your repository</title><defs><marker id="ah-github-pages-domain" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5A6775"/></marker></defs>
+<rect x="30" y="12" width="360" height="62" rx="10" fill="#FFFFFF" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="34.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="34.5">Visitor types yourdomain.com</tspan></text>
+<text class="l-en" x="210.0" y="53.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="53.0">The browser asks DNS: which server is this?</tspan></text>
+<text class="l-ta" x="210.0" y="34.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="34.8">Visitor yourdomain.com type செய்கிறார்</tspan></text>
+<text class="l-ta" x="210.0" y="52.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="52.6">Browser DNS-இடம் கேட்கிறது: எந்த server?</tspan></text>
+<path d="M210.0 76.0 L210.0 104.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-github-pages-domain)"/>
+<g class="lbl">
+<text class="l-en" x="222.0" y="90.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="90.0">DNS lookup</tspan></text>
+<text class="l-ta" x="222.0" y="90.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="90.0">DNS lookup</tspan></text>
+</g>
+<rect x="30" y="106" width="360" height="62" rx="10" fill="#EAF0F7" stroke="#B9C9DB" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="128.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="128.5">DNS records at your registrar</tspan></text>
+<text class="l-en" x="210.0" y="147.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="147.0">A @ → 185.199.108–111.153 · CNAME www</tspan></text>
+<text class="l-ta" x="210.0" y="128.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="128.8">Registrar-ல் உள்ள DNS records</tspan></text>
+<text class="l-ta" x="210.0" y="146.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="146.6">A @ → 185.199.108–111.153 · CNAME www</tspan></text>
+<path d="M210.0 170.0 L210.0 198.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-github-pages-domain)"/>
+<g class="lbl">
+<text class="l-en" x="222.0" y="184.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="184.0">connect to GitHub's IP</tspan></text>
+<text class="l-ta" x="222.0" y="184.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="184.0">GitHub IP-க்கு connect</tspan></text>
+</g>
+<rect x="30" y="200" width="360" height="62" rx="10" fill="#E8B64C" stroke="#C99A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="222.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="222.5">GitHub Pages servers</tspan></text>
+<text class="l-en" x="210.0" y="241.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="241.0">Match the domain to your repo · free HTTPS</tspan></text>
+<text class="l-ta" x="210.0" y="222.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="222.8">GitHub Pages servers</tspan></text>
+<text class="l-ta" x="210.0" y="240.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#0B1A2E"><tspan x="210.0" y="240.6">Domain-ஐ உங்கள் repo-வுடன் match · இலவச HTTPS</tspan></text>
+<path d="M210.0 264.0 L210.0 292.0" fill="none" stroke="#5A6775" stroke-width="1.7" marker-end="url(#ah-github-pages-domain)"/>
+<g class="lbl">
+<text class="l-en" x="222.0" y="278.0" font-size="12.0" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="278.0">serve your files</tspan></text>
+<text class="l-ta" x="222.0" y="278.0" font-size="11.4" font-weight="500" text-anchor="start" dominant-baseline="central" fill="#3C4A5A"><tspan x="222.0" y="278.0">உங்கள் files-ஐ அனுப்பும்</tspan></text>
+</g>
+<rect x="30" y="294" width="360" height="62" rx="10" fill="#0B1A2E" stroke="#0B1A2E" stroke-width="1.5"/>
+<text class="l-en" x="210.0" y="316.5" font-size="14.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="316.5">Your repository</tspan></text>
+<text class="l-en" x="210.0" y="335.0" font-size="11.5" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="335.0">yourname.github.io · index.html · CNAME</tspan></text>
+<text class="l-ta" x="210.0" y="316.8" font-size="13.3" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="316.8">உங்கள் repository</tspan></text>
+<text class="l-ta" x="210.0" y="334.6" font-size="10.9" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#F2F5F9"><tspan x="210.0" y="334.6">yourname.github.io · index.html · CNAME</tspan></text>
+<text class="l-en" x="210.0" y="388.0" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="388.0">The TXT verification record stops anyone</tspan></text>
+<text class="l-en" x="210.0" y="410.0" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="410.0">else publishing a site on your domain</tspan></text>
+<text class="l-ta" x="210.0" y="388.0" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="388.0">TXT verification record, வேறு யாரும்</tspan></text>
+<text class="l-ta" x="210.0" y="410.0" font-size="11.9" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#7A1D1D"><tspan x="210.0" y="410.0">உங்கள் domain-ல் site போடாமல் தடுக்கிறது</tspan></text>
+</svg>
