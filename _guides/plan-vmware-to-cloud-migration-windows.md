@@ -91,4 +91,4 @@ Before the first server moves: network ranges and connectivity to on-premises, D
 
 ## What's next
 
-You've completed the Cloud track. Next: prepare for interviews with [How to answer technical interview questions](/learn/how-to-answer-technical-interview-questions/).
+Next: [AWS AMIs explained](/learn/aws-ami-explained-create-copy-share-clean-up/) – build the standard server image your migrated and new servers start from.

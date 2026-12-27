@@ -89,4 +89,4 @@ No. Each extra nine costs far more effort. Match the SLO to what users actually 
 
 ## What's next
 
-You've completed the Monitoring track. Next: [What CI/CD means for operations teams](/learn/what-is-cicd-for-ops-teams/), or practise SRE interview questions in [Interview prep](/learn/interview-prep/).
+Next: [CPU usage vs CPU stress](/learn/cpu-usage-vs-cpu-stress-windows-server/). Then move on to [What CI/CD means for operations teams](/learn/what-is-cicd-for-ops-teams/), or practise SRE interview questions in [Interview prep](/learn/interview-prep/).
